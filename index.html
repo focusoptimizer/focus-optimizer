@@ -1,0 +1,3184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJTTV74P"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7592217674858825"
+       crossorigin="anonymous"></script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus Optimizer (focus-optimizer) - Count-Up Study Timer &amp; Daily Energy Tracker</title>
+  <meta name="description" content="Focus Optimizer (focus-optimizer) is a free count-up study timer and adaptive Pomodoro alternative backed by circadian chronobiology, ultradian rest cycles, and flow psychology." />
+  <meta name="keywords" content="focus-optimizer, focus optimizer, count up study timer, adaptive pomodoro timer, study timer with proportional breaks, circadian rhythm study planner, flow state stopwatch, ultradian rhythm timer" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- External SVG Favicon (Crawlable by Google Search) -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.svg" />
+
+  <!-- Social & Link Preview Thumbnail Metadata -->
+  <meta property="og:title" content="Focus Optimizer (focus-optimizer) - Count-Up Flow &amp; Circadian Study Companion" />
+  <meta property="og:description" content="Adaptive count-up stopwatch with automatic proportional recovery breaks, sleep &amp; meal peak curves, and study heatmaps." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/thumbnail.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Focus Optimizer (focus-optimizer) - Count-Up Flow &amp; Circadian Study Companion" />
+  <meta name="twitter:description" content="Adaptive count-up stopwatch with automatic proportional recovery breaks, sleep &amp; meal peak curves, and study heatmaps." />
+  <meta name="twitter:image" content="/thumbnail.png" />
+
+  <!-- Google Structured Data (Schema.org WebApplication) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Focus Optimizer",
+    "alternateName": ["focus-optimizer", "Focus Optimizer Study Companion"],
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "All",
+    "browserRequirements": "Requires JavaScript. Works offline in modern browsers.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Focus Optimizer (focus-optimizer) is a count-up study timer and adaptive Pomodoro alternative grounded in Csikszentmihalyi's flow theory, Borbely's two-process sleep model, and ultradian rest cycles.",
+    "featureList": [
+      "Count-up stopwatch without countdown interruptions",
+      "Automatic ultradian-weighted proportional recovery break calculator",
+      "Two-process circadian & meal-entrained 24-hour peak focus curve",
+      "5-stop personal flow calibration and 26-week study consistency heatmap",
+      "Optional Google Calendar and Google Tasks synchronization"
+    ]
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"DM Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            serif: ['"Lora"', 'Georgia', 'serif']
+          },
+          colors: {
+            alabaster: '#F7F5F0',
+            paper: '#FDFBF7',
+            sand: '#EFECE6',
+            stone: '#E4DFD5',
+            ink: '#1C1B18',
+            muted: '#68645E',
+            sage: '#3A6B56',
+            terracotta: '#C85A32',
+            ochre: '#B6802E',
+            hairline: '#DED9CE'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F7F5F0;
+      color: #1C1B18;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @keyframes subtlePulseGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(58, 107, 86, 0.14); }
+      50% { box-shadow: 0 0 0 10px rgba(58, 107, 86, 0.0); }
+    }
+    .flow-ring-active {
+      animation: subtlePulseGlow 3.2s ease-in-out infinite;
+    }
+
+    .tactile-btn {
+      transition: transform 110ms ease, background-color 150ms ease, box-shadow 150ms ease;
+    }
+    .tactile-btn:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #D2CCC0; border-radius: 9999px; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-sage/20 selection:text-ink">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TJTTV74P"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Top Header -->
+  <header class="w-full max-w-4xl mx-auto px-5 sm:px-8 pt-6 pb-3 flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5">
+      <button type="button" onclick="navigateToView('home')" class="flex items-center gap-2.5 text-left group cursor-pointer focus:outline-none">
+        <div class="w-8 h-8 rounded-full bg-paper border border-hairline flex items-center justify-center shadow-xs group-hover:border-sage transition">
+          <span class="w-2.5 h-2.5 rounded-full bg-sage"></span>
+        </div>
+        <div>
+          <span class="font-serif text-xl font-semibold tracking-tight text-ink">Focus Optimizer</span>
+          <span class="hidden sm:inline-block text-xs text-muted ml-2">Count-Up Study Timer &amp; Daily Energy Tracker</span>
+        </div>
+      </button>
+    </div>
+
+    <div class="flex items-center gap-2">
+      <!-- Dedicated About Us Page Navigation -->
+      <button
+        type="button"
+        id="nav-about-btn"
+        onclick="navigateToView('about')"
+        class="px-3.5 py-1.5 rounded-full text-xs font-medium border border-hairline bg-paper text-ink hover:bg-sand transition cursor-pointer"
+      >
+        About Us
+      </button>
+
+      <!-- Active Local Profile Button -->
+      <button
+        type="button"
+        id="btn-profile-account"
+        onclick="openAccountModal()"
+        class="px-3 py-1.5 rounded-full text-xs font-medium border border-hairline bg-paper text-ink hover:bg-sand transition flex items-center gap-1.5"
+        title="Switch or manage saved local user profiles"
+      >
+        <span class="w-2 h-2 rounded-full bg-sage"></span>
+        <span id="header-active-user">Guest</span>
+        <span class="text-muted text-[10px]">&#9662;</span>
+      </button>
+
+      <!-- Gentle Chime Toggle -->
+      <button
+        type="button"
+        id="btn-sound-toggle"
+        onclick="toggleSound()"
+        class="px-3 py-1.5 rounded-full text-xs font-medium border border-hairline bg-paper text-muted hover:text-ink transition flex items-center gap-1.5"
+        title="Toggle break-end chime"
+      >
+        <span id="sound-indicator" class="w-1.5 h-1.5 rounded-full bg-sage"></span>
+        <span id="sound-label">Chime On</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace (Study Timer Page) -->
+  <main id="main-workspace" class="w-full max-w-4xl mx-auto px-5 sm:px-8 py-4 sm:py-6 flex-1 flex flex-col gap-6">
+
+    <!-- Rotating Evidence-Based Study Tip Banner (Above Study Timer) -->
+    <aside aria-label="Study tip" class="bg-paper border border-hairline rounded-2xl px-4 sm:px-5 py-3 shadow-[0_2px_10px_rgba(28,27,24,0.02)] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+      <div class="flex items-start sm:items-center gap-2.5 min-w-0">
+        <span class="px-2 py-0.5 rounded-full bg-sage/12 text-sage text-[10px] font-semibold uppercase tracking-wider shrink-0 mt-0.5 sm:mt-0">
+          Study Tip <span id="flow-tip-counter">1/25</span>
+        </span>
+        <p class="text-xs text-ink leading-relaxed">
+          <span id="flow-tip-text">Avoid high-dopamine short-form feeds before and during breaks. Rapid novelty spikes raise baseline reward thresholds and make deep reading feel effortful.</span>
+          <span id="flow-tip-source" class="text-muted font-medium ml-1">(Volkow et al., 2011; Berridge &amp; Robinson, 2016)</span>
+        </p>
+      </div>
+      <button
+        type="button"
+        onclick="advanceFlowTip(true)"
+        class="self-end sm:self-center px-2.5 py-1 rounded-full border border-hairline bg-alabaster hover:bg-sand text-[11px] font-medium text-muted hover:text-ink transition shrink-0 cursor-pointer"
+        title="Show another research-backed tip (also rotates automatically on each break)"
+      >
+        Next Tip &rarr;
+      </button>
+    </aside>
+
+    <!-- 1. Count-Up Study Stopwatch & Proportional Break Card -->
+    <section id="timer-card" class="bg-paper border border-hairline rounded-3xl p-6 sm:p-10 shadow-[0_2px_16px_rgba(28,27,24,0.03)] transition-all">
+
+      <!-- Top Mode & Calibration Progress Indicator -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sand text-xs font-medium text-ink">
+          <span id="phase-dot" class="w-2 h-2 rounded-full bg-sage"></span>
+          <span id="phase-label">Count-Up Study Timer</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span id="flow-stage-badge" class="hidden sm:inline-block text-xs px-2.5 py-0.5 rounded-full bg-alabaster border border-hairline text-muted font-medium">
+            Stage: Ready
+          </span>
+          <span id="calibration-badge" class="text-xs text-muted font-medium">
+            Calibration: 0 / 5 sessions
+          </span>
+        </div>
+      </div>
+
+      <!-- Task Intention Line -->
+      <div class="max-w-md mx-auto mb-7">
+        <label for="session-intention" class="sr-only">Current task intention</label>
+        <input
+          id="session-intention"
+          type="text"
+          maxlength="120"
+          placeholder="What single task are you focusing on?"
+          onchange="saveIntention()"
+          oninput="saveIntention()"
+          class="w-full text-center bg-transparent border-b border-hairline focus:border-sage focus:outline-none pb-2 text-sm sm:text-base text-ink placeholder:text-muted/70 transition"
+        />
+      </div>
+
+      <!-- Count-Up / Break Dial -->
+      <div class="flex flex-col items-center justify-center my-2">
+        <div id="dial-shell" class="relative w-60 h-60 sm:w-68 sm:h-68 rounded-full bg-alabaster border border-hairline flex flex-col items-center justify-center shadow-inner">
+          <svg class="absolute inset-0 w-full h-full -rotate-90 pointer-events-none" viewBox="0 0 240 240">
+            <circle cx="120" cy="120" r="108" fill="none" stroke="#E4DFD5" stroke-width="4" />
+            <circle
+              id="dial-progress-ring"
+              cx="120" cy="120" r="108"
+              fill="none"
+              stroke="#3A6B56"
+              stroke-width="4.5"
+              stroke-linecap="round"
+              stroke-dasharray="678.58"
+              stroke-dashoffset="678.58"
+              class="transition-all duration-500 ease-out"
+            />
+          </svg>
+
+          <div id="dial-eyebrow" class="text-[11px] uppercase tracking-[0.14em] text-muted font-medium mb-1">
+            Elapsed Focus
+          </div>
+          <div id="timer-display" class="font-serif text-5xl sm:text-6xl font-normal tracking-tight text-ink tabular-nums">
+            00:00
+          </div>
+          <div id="timer-subtext" class="text-xs text-muted mt-2 max-w-[195px] text-center leading-relaxed">
+            Counts up freely until your focus fades
+          </div>
+        </div>
+      </div>
+
+      <!-- Primary Stopwatch & Flow-Stop Controls -->
+      <div class="flex flex-wrap items-center justify-center gap-3 mt-7">
+        <button
+          type="button"
+          id="btn-primary-action"
+          onclick="toggleStopwatch()"
+          class="tactile-btn px-7 py-3 rounded-full bg-sage hover:bg-[#2F5846] text-paper font-medium text-sm shadow-xs cursor-pointer"
+        >
+          Start Studying
+        </button>
+
+        <button
+          type="button"
+          id="btn-lost-flow"
+          onclick="triggerLostFlowState()"
+          class="tactile-btn px-5 py-3 rounded-full border border-terracotta/45 bg-terracotta/10 hover:bg-terracotta/20 text-terracotta font-semibold text-sm cursor-pointer"
+          title="Record elapsed study time, calibrate your average, and start a recovery break"
+        >
+          Lost Focus (Start Break)
+        </button>
+
+        <button
+          type="button"
+          onclick="openCustomAdjustModal()"
+          class="tactile-btn px-4 py-3 rounded-full border border-hairline bg-paper hover:bg-sand text-muted hover:text-ink font-medium text-xs cursor-pointer"
+          title="Set a new target study time or manually log a past session"
+        >
+          Set Goal / Log Past Time
+        </button>
+      </div>
+
+      <!-- Inline Custom Study Time & Manual Flow-Stop Panel -->
+      <div id="custom-adjust-panel" class="hidden mt-6 max-w-xl mx-auto p-4 sm:p-5 rounded-2xl bg-alabaster border border-hairline">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-semibold uppercase tracking-wider text-ink">Manual Goal &amp; Past Session Log</span>
+          <button type="button" onclick="closeCustomAdjustModal()" class="text-xs text-muted hover:text-ink px-2 py-0.5 rounded">&#10005;</button>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <form onsubmit="submitNewStudyTarget(event)" class="bg-paper p-3.5 rounded-xl border border-hairline space-y-2">
+            <label for="input-custom-target" class="block text-xs font-semibold text-ink">1. Set New Study Goal (mins)</label>
+            <p class="text-[11px] text-muted">Updates your dial goal ring for the current or next session.</p>
+            <div class="flex gap-2 pt-1">
+              <input id="input-custom-target" type="number" min="5" max="240" step="1" placeholder="e.g. 45" required class="w-full bg-alabaster border border-hairline focus:border-sage focus:outline-none rounded-lg px-3 py-1.5 text-xs text-ink tabular-nums">
+              <button type="submit" class="tactile-btn px-3 py-1.5 rounded-lg bg-sage text-paper text-xs font-semibold shrink-0">Set Goal</button>
+            </div>
+          </form>
+
+          <form onsubmit="submitManualFlowStop(event)" class="bg-paper p-3.5 rounded-xl border border-hairline space-y-2">
+            <label for="input-manual-stop" class="block text-xs font-semibold text-ink">2. Log Past Study Time (mins)</label>
+            <p class="text-[11px] text-muted">Adds a session (1-5) &amp; starts a recovery break.</p>
+            <div class="flex gap-2 pt-1">
+              <input id="input-manual-stop" type="number" min="1" max="240" step="1" placeholder="e.g. 34" required class="w-full bg-alabaster border border-hairline focus:border-terracotta focus:outline-none rounded-lg px-3 py-1.5 text-xs text-ink tabular-nums">
+              <button type="submit" class="tactile-btn px-3 py-1.5 rounded-lg bg-terracotta text-paper text-xs font-semibold shrink-0">Log &amp; Break</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Session & Break Accounting Footer (Day / Week / Year Study Totals) -->
+      <div class="mt-7 pt-5 border-t border-hairline/80 grid grid-cols-2 sm:grid-cols-5 gap-3 sm:gap-4 text-center max-w-2xl mx-auto">
+        <div>
+          <div class="text-[11px] text-muted uppercase tracking-wider">Elapsed Focus</div>
+          <div id="stat-current-block" class="font-serif text-xl font-medium text-ink tabular-nums mt-0.5">0 min</div>
+        </div>
+        <div>
+          <div class="text-[11px] text-muted uppercase tracking-wider">Earned Break</div>
+          <div id="stat-earned-break" class="font-serif text-xl font-medium text-terracotta tabular-nums mt-0.5">0 min</div>
+        </div>
+        <div>
+          <div class="text-[11px] text-muted uppercase tracking-wider">Day Study</div>
+          <div id="stat-day-total" class="font-serif text-xl font-medium text-sage tabular-nums mt-0.5">0m</div>
+        </div>
+        <div>
+          <div class="text-[11px] text-muted uppercase tracking-wider">Week Study</div>
+          <div id="stat-week-total" class="font-serif text-xl font-medium text-sage tabular-nums mt-0.5">0m</div>
+        </div>
+        <div class="col-span-2 sm:col-span-1">
+          <div class="text-[11px] text-muted uppercase tracking-wider">Year Study</div>
+          <div id="stat-year-total" class="font-serif text-xl font-medium text-ink tabular-nums mt-0.5">0h</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Next Session Suggestion & Personal Focus Average -->
+    <section class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+      <!-- Predicted Optimal Session & Peak Window Today (7 cols) -->
+      <div class="md:col-span-7 bg-paper border border-hairline rounded-3xl p-6 flex flex-col justify-between shadow-[0_2px_12px_rgba(28,27,24,0.02)] space-y-4">
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-sage">Suggested Next Session</span>
+            <span id="prediction-window-badge" class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-sage/10 text-sage">Peak Energy Window</span>
+          </div>
+          <div class="flex flex-wrap items-baseline gap-2.5">
+            <h2 id="prediction-headline" class="font-serif text-2xl sm:text-3xl font-normal text-ink">
+              Study 35m <span class="text-muted text-lg">&rarr; 7m break</span>
+            </h2>
+            <span id="prediction-time-pill" class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-sand text-ink tabular-nums">
+              Starting now
+            </span>
+          </div>
+          <p id="prediction-reason" class="text-xs sm:text-sm text-muted mt-2 leading-relaxed">
+            Adjusts automatically based on your sleep schedule, post-meal digestion windows, and your personal focus average.
+          </p>
+        </div>
+
+        <!-- Peak Study Period of the Day Callout -->
+        <div class="p-3.5 rounded-2xl bg-alabaster border border-hairline flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-ochre">Best Study Window Today</div>
+            <div id="peak-period-window" class="font-serif text-lg font-medium text-ink mt-0.5">09:30 - 11:30</div>
+            <div id="peak-period-detail" class="text-[11px] text-muted">Suggested block: 42 min &bull; Morning alertness peak</div>
+          </div>
+          <button type="button" onclick="applyPredictedTarget()" class="tactile-btn px-3.5 py-2 rounded-full bg-sand hover:bg-stone/80 border border-hairline text-xs font-semibold text-ink shrink-0">
+            Use Suggested Goal
+          </button>
+        </div>
+      </div>
+
+      <!-- 5-Stop Calibration & Direct Personal Baseline Card (5 cols) -->
+      <div class="md:col-span-5 bg-sand/70 border border-hairline rounded-3xl p-6 flex flex-col justify-between space-y-4">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">Your Focus Average</span>
+            <span id="profile-lock-badge" class="text-[11px] px-2.5 py-0.5 rounded-full bg-paper border border-hairline text-muted font-medium">
+              0 / 5
+            </span>
+          </div>
+          <div id="profile-duration-display" class="font-serif text-2xl sm:text-3xl font-normal text-ink">
+            35 min average
+          </div>
+          <p id="profile-explanation" class="text-xs text-muted mt-1.5 leading-relaxed">
+            Tap <strong>Lost Focus</strong> across 5 sessions to find your personal focus average, or enter your own estimate below.
+          </p>
+        </div>
+
+        <!-- Direct Personal Study Time Estimation & Previous Data Import -->
+        <div class="space-y-2.5 pt-2 border-t border-hairline/70">
+          <form onsubmit="saveDirectPersonalEstimate(event)" class="flex items-center gap-2">
+            <label for="input-direct-baseline" class="sr-only">Personal average minutes</label>
+            <input
+              id="input-direct-baseline"
+              type="number"
+              min="5"
+              max="240"
+              step="1"
+              placeholder="Set own average (mins)"
+              class="w-full bg-paper border border-hairline focus:border-sage focus:outline-none rounded-xl px-3 py-1.5 text-xs text-ink tabular-nums"
+            />
+            <button type="submit" class="tactile-btn px-3 py-1.5 rounded-xl bg-ink text-paper text-xs font-semibold shrink-0">
+              Save
+            </button>
+          </form>
+
+          <div class="flex items-center justify-between gap-2 text-[11px]">
+            <div id="calibration-dots" class="flex items-center gap-1.5"></div>
+            <button type="button" onclick="openLegacyImportModal()" class="text-sage font-semibold hover:underline">
+              + Import Past Data
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 24-Hour Energy, Sleep & Meal Chart -->
+    <section class="bg-paper border border-hairline rounded-3xl p-6 sm:p-8 shadow-[0_2px_12px_rgba(28,27,24,0.02)]">
+      <div class="flex flex-wrap items-start justify-between gap-4 mb-5">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">Daily Energy &amp; Schedule</span>
+          <h3 class="font-serif text-xl sm:text-2xl font-normal text-ink mt-0.5">Focus, Sleep, Meals &amp; Study Blocks</h3>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 text-xs text-muted">
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-xs bg-sage/25 border border-sage/50"></span> Study + Break
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-xs bg-stone/70 border border-hairline"></span> Sleep Window
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-terracotta"></span> Meal
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3.5 h-0.5 border-t-2 border-dashed border-ochre"></span> Predicted Energy (<span id="chart-sleep-score-badge" class="font-semibold text-ochre">Sleep: 88</span>)
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3 h-0.5 bg-ink"></span> Logged Focus (1-10)
+          </span>
+        </div>
+      </div>
+
+      <div class="w-full overflow-x-auto pb-1">
+        <div class="min-w-[600px]">
+          <svg id="rhythm-svg" viewBox="0 0 840 250" class="w-full h-auto select-none"></svg>
+        </div>
+      </div>
+
+      <div id="timeline-inspector" class="mt-3 px-3.5 py-2.5 rounded-xl bg-sand/70 border border-hairline flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
+        <span>Click any point on the 24-hour chart to inspect focus depth, sleep windows, and meal timing.</span>
+        <span class="tabular-nums font-medium text-ink" id="inspector-summary">Recovery breaks count toward daily study totals</span>
+      </div>
+    </section>
+
+    <!-- 4. Study Consistency Heatmap & To-Do List + Google Calendar / Tasks Sync -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+      <!-- Study Days Consistency Heatmap (7 cols) -->
+      <div class="lg:col-span-7 bg-paper border border-hairline rounded-3xl p-5 sm:p-6 shadow-[0_2px_12px_rgba(28,27,24,0.02)] flex flex-col justify-between">
+        <div>
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-sage">Consistency &amp; Momentum</span>
+              <h3 class="font-serif text-xl font-medium text-ink mt-0.5">Study Days Heatmap</h3>
+            </div>
+            <div class="flex items-center gap-3 text-[11px] text-muted tabular-nums">
+              <span>Streak: <strong id="heatmap-streak" class="text-ink font-semibold">0d</strong></span>
+              <span>Active Days: <strong id="heatmap-active-days" class="text-sage font-semibold">0</strong></span>
+            </div>
+          </div>
+
+          <div class="w-full overflow-x-auto pb-2">
+            <div id="study-heatmap-grid" class="inline-grid grid-flow-col grid-rows-7 gap-1 min-w-max"></div>
+          </div>
+        </div>
+
+        <div class="mt-3 pt-3 border-t border-hairline/70 flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted">
+          <span id="heatmap-hover-detail" class="truncate">Hover or tap any day square to inspect total study minutes.</span>
+          <div class="flex items-center gap-1 shrink-0">
+            <span>Less</span>
+            <span class="w-2.5 h-2.5 rounded-[3px] bg-sand border border-hairline"></span>
+            <span class="w-2.5 h-2.5 rounded-[3px] bg-sage/25"></span>
+            <span class="w-2.5 h-2.5 rounded-[3px] bg-sage/50"></span>
+            <span class="w-2.5 h-2.5 rounded-[3px] bg-sage/75"></span>
+            <span class="w-2.5 h-2.5 rounded-[3px] bg-sage"></span>
+            <span>More</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Integrated Study To-Do List & Google Calendar / Tasks Sync (5 cols) -->
+      <div class="lg:col-span-5 bg-sand/65 border border-hairline rounded-3xl p-5 sm:p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-ochre">Task List</span>
+              <h3 class="font-serif text-xl font-medium text-ink mt-0.5">Study To-Do List</h3>
+            </div>
+            <button type="button" onclick="openGoogleSyncModal()" class="px-2.5 py-1.5 rounded-full text-[11px] font-semibold border border-sage/40 bg-paper hover:bg-sage/10 text-sage transition flex items-center gap-1.5 shrink-0" title="Sync tasks &amp; study sessions with Google Calendar and Google Tasks">
+              <span id="google-sync-dot" class="w-2 h-2 rounded-full bg-muted/40"></span>
+              <span id="google-sync-btn-label">Google Sync</span>
+            </button>
+          </div>
+
+          <form onsubmit="addTodoItem(event)" class="flex items-center gap-2">
+            <input
+              id="input-new-todo"
+              type="text"
+              maxlength="100"
+              placeholder="Add task or topic to study..."
+              required
+              class="flex-1 min-w-0 bg-paper border border-hairline focus:border-sage focus:outline-none rounded-xl px-3 py-2 text-xs text-ink"
+            />
+            <button type="submit" class="tactile-btn px-3.5 py-2 rounded-xl bg-sage hover:bg-[#2F5846] text-paper font-semibold text-xs shrink-0">
+              + Add
+            </button>
+          </form>
+
+          <div id="todo-list-container" class="space-y-1.5 max-h-48 overflow-y-auto pr-1 text-xs"></div>
+        </div>
+
+        <div class="pt-2.5 border-t border-hairline/70 flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted">
+          <span id="todo-summary-text">0 tasks remaining</span>
+          <div class="flex items-center gap-2.5">
+            <button type="button" onclick="exportScheduleToICS()" class="text-sage font-semibold hover:underline" title="Download an .ics calendar event for your next suggested focus block">
+              + .ics Calendar Block
+            </button>
+            <button type="button" onclick="clearCompletedTodos()" class="hover:text-ink transition">
+              Clear Done
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Sleep, Meals, Profile & Session History (Always Visible) -->
+    <section id="settings-drawer" class="bg-paper border border-hairline rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+      <div class="flex items-center justify-between border-b border-hairline pb-4">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-sage">Schedule &amp; History</span>
+          <h3 class="font-serif text-xl font-normal text-ink mt-0.5">Sleep, Meal Schedule &amp; Session Log</h3>
+          <p class="text-xs text-muted mt-0.5">Changes save automatically to your local profile (<strong id="drawer-profile-name" class="text-ink">Guest</strong>).</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Sleep & Meal Times -->
+        <div class="space-y-4">
+          <!-- Sleep Schedule -->
+          <div class="bg-alabaster p-3.5 rounded-2xl border border-hairline space-y-2.5">
+            <div class="flex items-center justify-between">
+              <h4 class="text-xs font-semibold uppercase tracking-wider text-muted">Sleep &amp; Wake Times</h4>
+              <span id="sleep-duration-badge" class="text-[11px] font-medium text-sage">8.0h sleep</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <div>
+                <label for="sleep-bedtime" class="block text-muted text-[11px] mb-1">Bedtime</label>
+                <input id="sleep-bedtime" type="time" oninput="autoSaveSleepSchedule()" onchange="autoSaveSleepSchedule()" class="w-full bg-paper border border-hairline rounded-lg px-2.5 py-1.5 text-ink">
+              </div>
+              <div>
+                <label for="sleep-waketime" class="block text-muted text-[11px] mb-1">Wake Time</label>
+                <input id="sleep-waketime" type="time" oninput="autoSaveSleepSchedule()" onchange="autoSaveSleepSchedule()" class="w-full bg-paper border border-hairline rounded-lg px-2.5 py-1.5 text-ink">
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Meals List -->
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <h4 class="text-xs font-semibold uppercase tracking-wider text-muted">Daily Meal Times</h4>
+              <span id="meal-save-status" class="text-[11px] text-sage font-medium">Auto-saved</span>
+            </div>
+
+            <div id="meals-list-container" class="space-y-2"></div>
+
+            <form onsubmit="addNewMeal(event)" class="bg-alabaster p-2.5 rounded-xl border border-dashed border-hairline flex flex-wrap sm:flex-nowrap items-center gap-2 text-xs">
+              <input
+                id="input-new-meal-label"
+                type="text"
+                maxlength="40"
+                placeholder="Add meal (e.g. Brunch, Late Snack)"
+                required
+                class="flex-1 min-w-[130px] bg-paper border border-hairline focus:border-sage focus:outline-none rounded-lg px-2.5 py-1.5 text-ink"
+              />
+              <input
+                id="input-new-meal-time"
+                type="time"
+                value="16:00"
+                required
+                class="bg-paper border border-hairline focus:border-sage focus:outline-none rounded-lg px-2 py-1.5 text-ink tabular-nums"
+              />
+              <button type="submit" class="tactile-btn px-3 py-1.5 rounded-lg bg-sage text-paper font-semibold shrink-0">
+                + Add
+              </button>
+            </form>
+          </div>
+
+          <label class="flex items-center justify-between bg-alabaster p-3 rounded-xl border border-hairline text-xs cursor-pointer">
+            <span class="text-ink font-medium">Add extra recovery buffer after meals</span>
+            <input id="toggle-meal-buffer" type="checkbox" checked onchange="toggleSmartBreakRule()" class="rounded border-hairline text-sage focus:ring-sage">
+          </label>
+        </div>
+
+        <!-- Recorded Blocks & Profile Controls -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-muted">Recorded Study &amp; Break Log</h4>
+            <div class="flex gap-2">
+              <button type="button" onclick="seedRealisticDayData()" class="text-xs text-sage hover:underline">Load Sample Day</button>
+              <span class="text-hairline">|</span>
+              <button type="button" onclick="resetUserProfile()" class="text-xs text-terracotta hover:underline">Reset Average</button>
+            </div>
+          </div>
+          <div id="day-log-list" class="max-h-60 overflow-y-auto space-y-2 pr-1 text-xs"></div>
+
+          <div class="pt-1 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <button type="button" onclick="openAccountModal()" class="px-3 py-1.5 rounded-full bg-sand hover:bg-stone/70 text-ink font-medium transition">
+              Switch / Backup Profile
+            </button>
+            <button type="button" onclick="openLegacyImportModal()" class="px-3 py-1.5 rounded-full border border-hairline bg-paper hover:bg-sand text-muted hover:text-ink font-medium transition">
+              Import Past Data
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. How Focus Optimizer Works (Research-Backed Guide) -->
+    <section aria-labelledby="flow-science-heading" class="bg-paper border border-hairline rounded-3xl p-6 sm:p-8 shadow-[0_2px_12px_rgba(28,27,24,0.02)] space-y-5">
+      <div class="border-b border-hairline pb-4">
+        <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-sage">How It Works</span>
+        <h2 id="flow-science-heading" class="font-serif text-2xl font-normal text-ink mt-0.5">Why Count-Up Studying &amp; Body Rhythm Timing Work Better</h2>
+        <p class="text-xs sm:text-sm text-muted mt-1.5 leading-relaxed">
+          Traditional 25-minute countdown alarms often interrupt deep concentration right as you hit your stride. Focus Optimizer combines an open-ended stopwatch with research-backed break ratios and daily energy curves.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-xs sm:text-sm text-muted leading-relaxed">
+        <article class="bg-alabaster p-4 rounded-2xl border border-hairline space-y-1.5">
+          <h3 class="font-serif text-base font-medium text-ink">1. Uninterrupted Count-Up Stopwatch</h3>
+          <p>
+            Instead of watching a countdown clock, you work freely while time counts upward. When your concentration naturally dips, you end the block, building a personal average across 5 sessions without cutting deep focus short (Csikszentmihalyi, 1990).
+          </p>
+        </article>
+
+        <article class="bg-alabaster p-4 rounded-2xl border border-hairline space-y-1.5">
+          <h3 class="font-serif text-base font-medium text-ink">2. Proportional Recovery Breaks</h3>
+          <p>
+            Longer focus stretches require longer mental recovery. Focus Optimizer scales your break length to match the block you just finished, aligning with natural 90-minute ultradian rest cycles so fatigue does not build up across the afternoon (Kleitman, 1982).
+          </p>
+        </article>
+
+        <article class="bg-alabaster p-4 rounded-2xl border border-hairline space-y-1.5">
+          <h3 class="font-serif text-base font-medium text-ink">3. Sleep &amp; Meal Energy Curves</h3>
+          <p>
+            Alertness rises once morning sleep inertia clears, dips slightly after meals during digestion, and tapers off before bedtime. Your suggested block length adapts automatically to match each window of your day (Borbely, 1982; Monk, 2005).
+          </p>
+        </article>
+      </div>
+
+      <!-- Flow-Safe Sponsor Notice -->
+      <aside id="below-fold-ad-slot" aria-label="Sponsored study resources" class="rounded-2xl bg-alabaster/80 border border-dashed border-hairline px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted">
+        <span>Focus Optimizer is free for students &amp; researchers. Supported by non-intrusive below-the-fold placements.</span>
+        <span class="uppercase tracking-wider text-[10px] font-medium text-muted/80">Distraction-Free Timer</span>
+      </aside>
+    </section>
+
+  </main>
+
+  <!-- Dedicated About Us Page View -->
+  <section id="about-us" aria-labelledby="about-us-heading" class="hidden w-full max-w-4xl mx-auto px-5 sm:px-8 py-4 sm:py-6 flex-1 flex flex-col justify-center">
+    <div class="bg-paper border border-hairline rounded-3xl p-6 sm:p-10 shadow-[0_2px_16px_rgba(28,27,24,0.03)] space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-hairline pb-4">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-sage">Our Story</span>
+          <h1 id="about-us-heading" class="font-serif text-2xl sm:text-3xl font-normal text-ink mt-0.5">About Focus Optimizer</h1>
+        </div>
+        <button
+          type="button"
+          onclick="navigateToView('home')"
+          class="px-4 py-2 rounded-full text-xs font-medium border border-hairline bg-alabaster hover:bg-sand text-ink transition cursor-pointer"
+        >
+          &larr; Back to Study Timer
+        </button>
+      </div>
+
+      <p class="text-sm sm:text-base text-ink leading-relaxed max-w-2xl">
+        Focus Optimizer is meant to help you unlock flow-state, in a way that other traditional study methods don't - by creating timed study blocks based on your own schedule. As the creator of Focus Optimizer, I am an engineering student currently attending university. I built this website to be my ideal study website, and I am always looking for ways to improve it so if you have any feedback contact me at the address listed in the "<button type="button" onclick="openLegalModal('contact')" class="text-sage font-medium underline underline-offset-4 hover:text-ink transition cursor-pointer">Contact</button>" section below. Happy studying!
+      </p>
+
+      <div class="pt-2">
+        <button
+          type="button"
+          onclick="navigateToView('home')"
+          class="tactile-btn px-6 py-2.5 rounded-full bg-sage hover:bg-[#2F5846] text-paper font-medium text-xs sm:text-sm shadow-xs cursor-pointer"
+        >
+          Start Studying
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publisher Footer with Legal, Privacy & Security Disclosures -->
+  <footer class="w-full max-w-4xl mx-auto px-5 sm:px-8 pt-2 pb-8 text-xs text-muted">
+    <div class="border-t border-hairline pt-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <span class="font-serif font-medium text-ink">Focus Optimizer</span>
+        <span>&bull; Local-First Adaptive Study Timer</span>
+      </div>
+      <nav aria-label="Legal and support links" class="flex flex-wrap items-center justify-center gap-4">
+        <button type="button" onclick="openLegalModal('privacy')" class="hover:text-ink underline-offset-4 hover:underline transition">Privacy Policy</button>
+        <button type="button" onclick="openLegalModal('terms')" class="hover:text-ink underline-offset-4 hover:underline transition">Terms of Use</button>
+        <button type="button" onclick="openLegalModal('security')" class="hover:text-ink underline-offset-4 hover:underline transition">Local Data &amp; Security</button>
+        <button type="button" onclick="openLegalModal('contact')" class="hover:text-ink underline-offset-4 hover:underline transition">Contact</button>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Google Calendar & Google Tasks Integration Modal -->
+  <div id="google-sync-modal" class="hidden fixed inset-0 z-50 bg-ink/35 backdrop-blur-[2px] flex items-center justify-center p-4">
+    <div class="bg-paper border border-hairline rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-sage">Google Workspace Sync</span>
+          <h3 class="font-serif text-xl font-medium text-ink mt-0.5">Sync Google Calendar &amp; Tasks</h3>
+          <p class="text-xs text-muted mt-1 leading-relaxed">
+            Pull your Google Tasks into your Study To-Do List and push completed sessions or suggested blocks directly to Google Calendar.
+          </p>
+        </div>
+        <button type="button" onclick="closeGoogleSyncModal()" class="p-1.5 rounded-full hover:bg-sand text-muted hover:text-ink transition">&#10005;</button>
+      </div>
+
+      <div class="space-y-3 text-xs">
+        <div class="bg-sand/60 p-3.5 rounded-2xl border border-hairline space-y-2">
+          <label for="input-google-client-id" class="block font-semibold text-ink">Google OAuth 2.0 Web Client ID</label>
+          <p class="text-[11px] text-muted leading-relaxed">
+            Enter your Google Cloud OAuth Client ID (with <code class="bg-paper px-1 rounded">calendar.events</code> &amp; <code class="bg-paper px-1 rounded">tasks</code> scopes enabled) to connect directly in your browser.
+          </p>
+          <input
+            id="input-google-client-id"
+            type="text"
+            placeholder="123456789-abcdef.apps.googleusercontent.com"
+            onchange="saveGoogleClientId(this.value)"
+            class="w-full bg-paper border border-hairline focus:border-sage focus:outline-none rounded-xl px-3 py-2 text-xs text-ink font-mono"
+          />
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <button type="button" onclick="connectGoogleAccount()" class="tactile-btn px-4 py-2 rounded-full bg-sage hover:bg-[#2F5846] text-paper font-semibold text-xs">
+            Connect Google Account
+          </button>
+          <button type="button" onclick="syncGoogleTasksAndCalendarNow()" class="tactile-btn px-4 py-2 rounded-full border border-hairline bg-sand hover:bg-stone/70 text-ink font-semibold text-xs">
+            Sync Now
+          </button>
+        </div>
+
+        <div id="google-sync-status-box" class="p-3 rounded-xl bg-paper border border-hairline text-[11px] text-muted">
+          Status: <strong class="text-ink">Not connected</strong> &bull; You can also export any session or suggested block instantly as a universal <code class="bg-sand px-1 rounded">.ics</code> calendar file below.
+        </div>
+
+        <div class="pt-2 border-t border-hairline flex flex-wrap items-center justify-between gap-2">
+          <button type="button" onclick="exportScheduleToICS()" class="px-3.5 py-2 rounded-full border border-sage/40 bg-sage/10 hover:bg-sage/20 text-sage font-semibold text-xs transition">
+            Download Suggested Session (.ics)
+          </button>
+          <button type="button" onclick="closeGoogleSyncModal()" class="px-4 py-2 rounded-full bg-ink text-paper font-semibold text-xs">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal, Privacy & Security Disclosure Modal -->
+  <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-ink/35 backdrop-blur-[2px] flex items-center justify-center p-4">
+    <div class="bg-paper border border-hairline rounded-3xl max-w-lg w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span id="legal-modal-eyebrow" class="text-[11px] font-semibold uppercase tracking-[0.12em] text-sage">Focus Optimizer Info</span>
+          <h3 id="legal-modal-title" class="font-serif text-xl font-medium text-ink mt-0.5">Privacy Policy</h3>
+        </div>
+        <button type="button" onclick="closeLegalModal()" class="p-1.5 rounded-full hover:bg-sand text-muted hover:text-ink transition">&#10005;</button>
+      </div>
+      <div id="legal-modal-body" class="text-xs text-muted leading-relaxed space-y-3 max-h-80 overflow-y-auto pr-1"></div>
+      <div class="pt-2 border-t border-hairline flex justify-end">
+        <button type="button" onclick="closeLegalModal()" class="px-4 py-2 rounded-full bg-ink text-paper text-xs font-semibold">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local Profile Sign-In & Backup Modal -->
+  <div id="account-modal" class="hidden fixed inset-0 z-50 bg-ink/35 backdrop-blur-[2px] flex items-center justify-center p-4">
+    <div class="bg-paper border border-hairline rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-5">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-sage">Local Profiles</span>
+          <h3 class="font-serif text-xl font-medium text-ink mt-0.5">Sign In or Create Profile</h3>
+          <p class="text-xs text-muted mt-1 leading-relaxed">
+            Your sleep times, meals, 5-session focus average, and study history are saved locally in this browser under your profile name.
+          </p>
+        </div>
+        <button type="button" onclick="closeAccountModal()" class="p-1.5 rounded-full hover:bg-sand text-muted hover:text-ink transition">&#10005;</button>
+      </div>
+
+      <div>
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-muted mb-2">Saved Profiles on This Device</div>
+        <div id="saved-profiles-list" class="space-y-2 max-h-40 overflow-y-auto pr-1"></div>
+      </div>
+
+      <form onsubmit="handleProfileLoginOrCreate(event)" class="bg-sand/60 p-4 rounded-2xl border border-hairline space-y-3">
+        <div class="text-xs font-semibold text-ink">Create New or Unlock Profile</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <div>
+            <label for="profile-username-input" class="block text-[11px] text-muted mb-1">Profile Name</label>
+            <input id="profile-username-input" type="text" required maxlength="28" placeholder="e.g. Alex" class="w-full bg-paper border border-hairline focus:border-sage focus:outline-none rounded-xl px-3 py-2 text-xs text-ink">
+          </div>
+          <div>
+            <label for="profile-pin-input" class="block text-[11px] text-muted mb-1">Passcode (Optional, SHA-256)</label>
+            <input id="profile-pin-input" type="password" maxlength="20" placeholder="Optional PIN" class="w-full bg-paper border border-hairline focus:border-sage focus:outline-none rounded-xl px-3 py-2 text-xs text-ink">
+          </div>
+        </div>
+        <button type="submit" class="tactile-btn w-full py-2.5 rounded-full bg-sage hover:bg-[#2F5846] text-paper font-medium text-xs shadow-xs">
+          Save &amp; Sign In to Profile
+        </button>
+      </form>
+
+      <div class="pt-2 border-t border-hairline flex flex-wrap items-center justify-between gap-2 text-xs">
+        <button type="button" onclick="recoverLegacyBrowserStorage(true)" class="px-3 py-1.5 rounded-full border border-sage/40 bg-sage/10 hover:bg-sage/20 text-sage font-medium transition">
+          Recover Older Version Data
+        </button>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="exportProfileBackup()" class="px-3 py-1.5 rounded-full border border-hairline bg-paper hover:bg-sand text-ink font-medium transition">
+            Export (.json)
+          </button>
+          <label class="px-3 py-1.5 rounded-full border border-hairline bg-paper hover:bg-sand text-ink font-medium transition cursor-pointer">
+            Import
+            <input type="file" accept=".json,application/json" onchange="importProfileBackup(event)" class="hidden">
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Previous Iteration / Legacy Data Import Modal -->
+  <div id="legacy-import-modal" class="hidden fixed inset-0 z-50 bg-ink/35 backdrop-blur-[2px] flex items-center justify-center p-4">
+    <div class="bg-paper border border-hairline rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-[0.12em] text-ochre">Restore Progress</span>
+          <h3 class="font-serif text-xl font-medium text-ink mt-0.5">Import Past Study Data</h3>
+          <p class="text-xs text-muted mt-1 leading-relaxed">
+            Paste past session lengths (e.g. <code class="bg-sand px-1 rounded">25, 32, 35, 30, 38</code>) or JSON data from an earlier version of Focus Optimizer to restore your focus average.
+          </p>
+        </div>
+        <button type="button" onclick="closeLegacyImportModal()" class="p-1.5 rounded-full hover:bg-sand text-muted hover:text-ink transition">&#10005;</button>
+      </div>
+
+      <form onsubmit="handleLegacyDataImport(event)" class="space-y-3">
+        <textarea
+          id="legacy-data-textarea"
+          rows="4"
+          required
+          placeholder="Example: 28, 34, 36, 31, 35  OR  paste exported JSON from a previous version..."
+          class="w-full bg-alabaster border border-hairline focus:border-sage focus:outline-none rounded-2xl p-3 text-xs text-ink font-mono"
+        ></textarea>
+        <div class="flex items-center justify-end gap-2">
+          <button type="button" onclick="closeLegacyImportModal()" class="px-4 py-2 rounded-full border border-hairline text-xs text-muted hover:text-ink">
+            Cancel
+          </button>
+          <button type="submit" class="tactile-btn px-5 py-2 rounded-full bg-sage hover:bg-[#2F5846] text-paper text-xs font-semibold">
+            Import &amp; Save
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating Toast Notification -->
+  <div id="quiet-toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-ink text-paper text-xs font-medium shadow-lg transition-opacity duration-200 max-w-[92vw] text-center"></div>
+
+  <script>
+    // --- 25 Evidence-Based Study & Focus Tips ---
+    const FLOW_STATE_TIPS = [
+      {
+        text: 'Avoid high-dopamine short-form feeds before and during breaks. Rapid novelty spikes raise baseline reward thresholds and make deep reading feel effortful.',
+        source: 'Volkow et al., 2011; Berridge & Robinson, 2016'
+      },
+      {
+        text: 'Match task difficulty to roughly 4% above your current skill level. Tasks too easy trigger boredom; tasks far too hard trigger anxiety and block deep focus.',
+        source: 'Csikszentmihalyi, 1990; Kotler, 2014'
+      },
+      {
+        text: 'Work on one clearly defined goal per block. Ambiguous goals split prefrontal working memory and prevent sustained attention.',
+        source: 'Locke & Latham, 2002; Csikszentmihalyi, 1990'
+      },
+      {
+        text: 'Place your phone in another room rather than face-down on your desk. Even a silenced phone nearby occupies passive attentional capacity.',
+        source: 'Ward et al., 2017'
+      },
+      {
+        text: 'Allow 10 to 15 minutes of initial friction when starting a difficult task. Deep focus rarely arrives in minute one; push past the warm-up ramp.',
+        source: 'Nakamura & Csikszentmihalyi, 2009'
+      },
+      {
+        text: 'After switching tasks, residual attention remains stuck on the previous topic for up to 20 minutes. Finish or park one problem before opening another.',
+        source: 'Leroy, 2009'
+      },
+      {
+        text: 'Use breaks for low-stimulation rest such as walking, stretching, or looking out a window rather than dense text or social feeds.',
+        source: 'Berman et al., 2008; Kaplan, 1995'
+      },
+      {
+        text: 'Schedule your hardest analytical problem solving 1.5 to 4.5 hours after waking, when morning cortisol and core temperature accelerate processing speed.',
+        source: 'Czeisler et al., 1999; Schmidt et al., 2007'
+      },
+      {
+        text: 'Get 5 to 10 minutes of outdoor morning sunlight shortly after waking to anchor your circadian clock and sharpen daytime alertness.',
+        source: 'Huberman & Panda; Roenneberg et al., 2007'
+      },
+      {
+        text: 'Respect 90-minute ultradian cycles. Human alertness oscillates across roughly 90 to 120 minute waves followed by a natural dip requiring recovery.',
+        source: 'Kleitman, 1982; Rossi, 1991'
+      },
+      {
+        text: 'Close eyes for 60 to 120 seconds of wakeful rest immediately after learning dense material to accelerate hippocampal memory consolidation.',
+        source: 'Wamsley, 2019; Dewar et al., 2012'
+      },
+      {
+        text: 'Avoid caffeine in the first 60 to 90 minutes after waking so adenosine clears naturally and you avoid an early-afternoon energy crash.',
+        source: 'Fredholm et al., 1999; Drake et al., 2013'
+      },
+      {
+        text: 'Keep high-glycemic meals light before heavy study blocks. Large carbohydrate loads trigger post-meal drowsiness for 60 to 90 minutes.',
+        source: 'Monk, 2005; Benton & Parker, 1998'
+      },
+      {
+        text: 'Maintain a cool room temperature around 20-21 C (68-70 F). Mild warmth accelerates mental fatigue and slows cognitive reaction time.',
+        source: 'Seppanen et al., 2006'
+      },
+      {
+        text: 'Use active recall and self-testing rather than passive re-reading. Retrieving answers from memory forces the active feedback loop needed for deep focus.',
+        source: 'Roediger & Karpicke, 2006'
+      },
+      {
+        text: 'Write down intrusive off-topic thoughts on a scratchpad during a session so your working memory can release them without breaking momentum.',
+        source: 'Masicampo & Baumeister, 2011'
+      },
+      {
+        text: 'Stop a study session slightly before total exhaustion and jot down the exact first step for your next session to make restarting effortless.',
+        source: 'Zeigarnik, 1927; Newport, 2016'
+      },
+      {
+        text: 'Use steady ambient sound or instrumental audio without lyrics during reading and writing. Spoken lyrics compete directly with verbal working memory.',
+        source: 'Perham & Currie, 2014'
+      },
+      {
+        text: 'Stay hydrated: even 1 to 2 percent mild dehydration measurably impairs sustained attention, working memory, and visual vigilance.',
+        source: 'Ganio et al., 2011; Adan, 2012'
+      },
+      {
+        text: 'Take a 10 to 15 minute brisk walk during afternoon energy dips to boost prefrontal blood flow and restore executive focus without caffeine.',
+        source: 'Oppezzo & Schwartz, 2014; Hillman et al., 2008'
+      },
+      {
+        text: 'Prioritize 7.5 to 8.5 hours of consistent sleep. Losing even 90 minutes of sleep reduces next-day sustained attention and slows working memory.',
+        source: 'Van Dongen et al., 2003; Walker, 2017'
+      },
+      {
+        text: 'Dim overhead lights 90 minutes before bedtime to allow natural melatonin rise and protect deep slow-wave sleep for memory retention.',
+        source: 'Gooley et al., 2011'
+      },
+      {
+        text: 'Practice two slow physiological sighs (double inhale through the nose, long exhale through the mouth) before studying to calm pre-exam stress.',
+        source: 'Balban et al., 2023'
+      },
+      {
+        text: 'Keep a consistent wake time within 30 minutes across weekdays and weekends to prevent social jetlag from blunting morning focus.',
+        source: 'Wittmann et al., 2006'
+      },
+      {
+        text: 'Close extra browser tabs before starting the stopwatch. Visual clutter forces continuous micro-decisions that drain executive control.',
+        source: 'McMains & Kastner, 2011'
+      }
+    ];
+
+    let currentTipIndex = Math.floor(Math.random() * FLOW_STATE_TIPS.length);
+
+    function renderFlowTip() {
+      const tip = FLOW_STATE_TIPS[currentTipIndex % FLOW_STATE_TIPS.length];
+      const textEl = document.getElementById('flow-tip-text');
+      const sourceEl = document.getElementById('flow-tip-source');
+      const counterEl = document.getElementById('flow-tip-counter');
+      if (textEl) textEl.textContent = tip.text;
+      if (sourceEl) sourceEl.textContent = `(${tip.source})`;
+      if (counterEl) counterEl.textContent = `${(currentTipIndex % FLOW_STATE_TIPS.length) + 1}/${FLOW_STATE_TIPS.length}`;
+    }
+
+    function advanceFlowTip(manualClick = false) {
+      currentTipIndex = (currentTipIndex + 1) % FLOW_STATE_TIPS.length;
+      renderFlowTip();
+      if (manualClick && typeof showQuietToast === 'function') {
+        showQuietToast('Loaded next study tip.');
+      }
+    }
+
+    // --- Page Navigation (Study Timer vs Dedicated About Us Page) ---
+    function navigateToView(viewName) {
+      const mainEl = document.getElementById('main-workspace');
+      const aboutEl = document.getElementById('about-us');
+      const aboutBtn = document.getElementById('nav-about-btn');
+      if (!mainEl || !aboutEl) return;
+
+      if (viewName === 'about') {
+        mainEl.classList.add('hidden');
+        aboutEl.classList.remove('hidden');
+        if (aboutBtn) {
+          aboutBtn.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold border border-sage bg-sage/10 text-sage transition cursor-pointer';
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        aboutEl.classList.add('hidden');
+        mainEl.classList.remove('hidden');
+        if (aboutBtn) {
+          aboutBtn.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium border border-hairline bg-paper text-ink hover:bg-sand transition cursor-pointer';
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    const VAULT_STORAGE_KEY = 'focuspulse_vault_v7';
+    const LEGACY_KEYS = [
+      'focuspulse_vault_v6',
+      'focuspulse_vault_v5',
+      'focuspulse_vault_v4',
+      'focuspulse_vault_v3',
+      'focuspulse_vault_v2',
+      'focuspulse_vault_v1',
+      'focuspulse_v3_state',
+      'focuspulse_v2_state',
+      'focuspulse_state'
+    ];
+
+    const DEFAULT_MEALS = [
+      { id: 'meal_1', label: 'Breakfast', time: '08:00' },
+      { id: 'meal_2', label: 'Lunch', time: '12:30' },
+      { id: 'meal_3', label: 'Afternoon Snack', time: '15:45' },
+      { id: 'meal_4', label: 'Dinner', time: '19:00' }
+    ];
+
+    const DEFAULT_DATA = {
+      pin: '',
+      soundEnabled: true,
+      smartBreakAdjustment: true,
+      intention: 'Deep synthesis & problem solving',
+      googleSync: {
+        clientId: '',
+        connectedEmail: '',
+        lastSyncedAt: ''
+      },
+      todos: [
+        { id: 'todo_1', text: 'Review core lecture concepts', completed: false, googleTaskId: '' },
+        { id: 'todo_2', text: 'Complete timed practice problems', completed: false, googleTaskId: '' }
+      ],
+      profile: {
+        isCalibrated: false,
+        manualOverride: false,
+        savedOptimalMinutes: 35,
+        customTargetMinutes: 35,
+        calibrationStops: []
+      },
+      sleep: {
+        bedtime: '23:15',
+        wakeTime: '07:15'
+      },
+      meals: [
+        { id: 'meal_1', label: 'Breakfast', time: '08:00' },
+        { id: 'meal_2', label: 'Lunch', time: '12:30' },
+        { id: 'meal_3', label: 'Afternoon Snack', time: '15:45' },
+        { id: 'meal_4', label: 'Dinner', time: '19:00' }
+      ],
+      entries: []
+    };
+
+    // --- Client-Side Security & Sanitization Helpers ---
+    function escapeHtml(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function sanitizeCleanText(str, maxLen = 80, fallback = '') {
+      if (typeof str !== 'string') return fallback;
+      const cleaned = str.replace(/[\u0000-\u001F\u007F<>]/g, '').trim().slice(0, maxLen);
+      return cleaned || fallback;
+    }
+
+    async function hashPinSHA256(pinText) {
+      if (!pinText) return '';
+      try {
+        if (window.crypto && window.crypto.subtle) {
+          const enc = new TextEncoder().encode('fp_salt_v1:' + pinText);
+          const buf = await window.crypto.subtle.digest('SHA-256', enc);
+          const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+          return 'sha256:' + hex;
+        }
+      } catch (e) {}
+      return pinText;
+    }
+
+    async function verifyPinMatch(storedPin, enteredPin) {
+      if (!storedPin) return true;
+      if (!enteredPin) return false;
+      if (storedPin.startsWith('sha256:')) {
+        const hashedAttempt = await hashPinSHA256(enteredPin);
+        return hashedAttempt === storedPin;
+      }
+      return storedPin === enteredPin;
+    }
+
+    function stripUnsafeKeys(obj) {
+      if (!obj || typeof obj !== 'object') return obj;
+      if (Array.isArray(obj)) return obj.map(stripUnsafeKeys);
+      const clean = {};
+      for (const key of Object.keys(obj)) {
+        if (key === '__proto__' || key === 'constructor' || key === 'prototype') continue;
+        clean[key] = stripUnsafeKeys(obj[key]);
+      }
+      return clean;
+    }
+
+    function cloneDefaultUserData() {
+      return JSON.parse(JSON.stringify(DEFAULT_DATA));
+    }
+
+    function normalizeMealsList(rawMeals) {
+      if (Array.isArray(rawMeals)) {
+        return rawMeals
+          .filter(m => m && typeof m === 'object')
+          .map((m, idx) => ({
+            id: sanitizeCleanText(String(m.id || `meal_${Date.now()}_${idx}`), 40, `meal_${idx}`),
+            label: sanitizeCleanText(m.label, 40, `Meal ${idx + 1}`),
+            time: (typeof m.time === 'string' && /^\d{2}:\d{2}$/.test(m.time)) ? m.time : '12:00'
+          }))
+          .sort((a, b) => timeToHours(a.time) - timeToHours(b.time));
+      }
+      if (rawMeals && typeof rawMeals === 'object') {
+        const legacyMap = [
+          { key: 'breakfast', label: 'Breakfast' },
+          { key: 'lunch', label: 'Lunch' },
+          { key: 'snack', label: 'Afternoon Snack' },
+          { key: 'dinner', label: 'Dinner' }
+        ];
+        const converted = [];
+        legacyMap.forEach((item, idx) => {
+          if (typeof rawMeals[item.key] === 'string' && /^\d{2}:\d{2}$/.test(rawMeals[item.key])) {
+            converted.push({ id: `meal_${idx + 1}`, label: item.label, time: rawMeals[item.key] });
+          }
+        });
+        return converted.length > 0 ? converted.sort((a, b) => timeToHours(a.time) - timeToHours(b.time)) : JSON.parse(JSON.stringify(DEFAULT_MEALS));
+      }
+      return JSON.parse(JSON.stringify(DEFAULT_MEALS));
+    }
+
+    function getLocalDateKey(dateObj = new Date()) {
+      const y = dateObj.getFullYear();
+      const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+      const d = String(dateObj.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function parseLocalDateKey(dateKey) {
+      const [y, m, d] = dateKey.split('-').map(Number);
+      return new Date(y, (m || 1) - 1, d || 1);
+    }
+
+    function formatMinutesCompact(totalMins) {
+      const mins = Math.max(0, Math.round(totalMins));
+      if (mins < 60) return `${mins}m`;
+      const h = Math.floor(mins / 60);
+      const m = mins % 60;
+      return m === 0 ? `${h}h` : `${h}h ${m}m`;
+    }
+
+    function normalizeUserData(rawUser) {
+      const base = cloneDefaultUserData();
+      if (!rawUser || typeof rawUser !== 'object') return base;
+      const mergedProfile = { ...base.profile, ...(rawUser.profile || {}) };
+      if (!Array.isArray(mergedProfile.calibrationStops)) {
+        mergedProfile.calibrationStops = [];
+      }
+      mergedProfile.calibrationStops = mergedProfile.calibrationStops
+        .map(n => Math.max(1, Math.min(240, Math.round(Number(n) || 0))))
+        .filter(n => n > 0)
+        .slice(-5);
+
+      const rawSleep = (rawUser.sleep && typeof rawUser.sleep === 'object') ? rawUser.sleep : {};
+      const todayKey = getLocalDateKey(new Date());
+      const normalizedEntries = Array.isArray(rawUser.entries)
+        ? rawUser.entries
+            .filter(e => e && typeof e === 'object')
+            .slice(-1500)
+            .map((e, idx) => ({
+              id: Number(e.id) || (Date.now() + idx),
+              dateKey: typeof e.dateKey === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(e.dateKey) ? e.dateKey : todayKey,
+              timeStr: typeof e.timeStr === 'string' && /^\d{2}:\d{2}$/.test(e.timeStr) ? e.timeStr : '12:00',
+              hourFloat: Math.max(0, Math.min(24, Number(e.hourFloat) || 12)),
+              durationMins: Math.max(1, Math.min(480, Math.round(Number(e.durationMins) || 15))),
+              focusScore: Math.max(1, Math.min(10, Number(e.focusScore) || 7)),
+              isFocused: Boolean(e.isFocused),
+              type: e.type === 'BREAK' ? 'BREAK' : 'STUDY',
+              task: sanitizeCleanText(e.task, 80, 'Study Session'),
+              note: sanitizeCleanText(e.note, 160, '')
+            }))
+        : [];
+      const rawTodos = Array.isArray(rawUser.todos)
+        ? rawUser.todos
+            .filter(t => t && typeof t === 'object')
+            .slice(0, 150)
+            .map((t, idx) => ({
+              id: sanitizeCleanText(String(t.id || `todo_${Date.now()}_${idx}`), 48, `todo_${idx}`),
+              text: sanitizeCleanText(t.text, 100, 'Study task'),
+              completed: Boolean(t.completed),
+              googleTaskId: sanitizeCleanText(String(t.googleTaskId || ''), 96, '')
+            }))
+        : JSON.parse(JSON.stringify(DEFAULT_DATA.todos));
+      const rawGoogle = (rawUser.googleSync && typeof rawUser.googleSync === 'object') ? rawUser.googleSync : {};
+      return {
+        ...base,
+        pin: typeof rawUser.pin === 'string' ? rawUser.pin.slice(0, 96) : '',
+        soundEnabled: rawUser.soundEnabled !== undefined ? Boolean(rawUser.soundEnabled) : true,
+        smartBreakAdjustment: rawUser.smartBreakAdjustment !== undefined ? Boolean(rawUser.smartBreakAdjustment) : true,
+        intention: sanitizeCleanText(rawUser.intention, 120, base.intention),
+        googleSync: {
+          clientId: sanitizeCleanText(rawGoogle.clientId || '', 140, ''),
+          connectedEmail: sanitizeCleanText(rawGoogle.connectedEmail || '', 80, ''),
+          lastSyncedAt: sanitizeCleanText(rawGoogle.lastSyncedAt || '', 40, '')
+        },
+        todos: rawTodos,
+        profile: mergedProfile,
+        sleep: {
+          bedtime: typeof rawSleep.bedtime === 'string' && /^\d{2}:\d{2}$/.test(rawSleep.bedtime) ? rawSleep.bedtime : base.sleep.bedtime,
+          wakeTime: typeof rawSleep.wakeTime === 'string' && /^\d{2}:\d{2}$/.test(rawSleep.wakeTime) ? rawSleep.wakeTime : base.sleep.wakeTime
+        },
+        meals: normalizeMealsList(rawUser.meals),
+        entries: normalizedEntries
+      };
+    }
+
+    function readRawVaultString() {
+      try {
+        const fromLocal = localStorage.getItem(VAULT_STORAGE_KEY);
+        if (fromLocal) return fromLocal;
+      } catch (e) {}
+      try {
+        if (window.name && window.name.startsWith('FP_VAULT:')) {
+          return window.name.slice('FP_VAULT:'.length);
+        }
+      } catch (e) {}
+      return null;
+    }
+
+    function writeRawVaultString(jsonStr) {
+      try {
+        localStorage.setItem(VAULT_STORAGE_KEY, jsonStr);
+      } catch (e) {}
+      try {
+        window.name = 'FP_VAULT:' + jsonStr;
+      } catch (e) {}
+    }
+
+    function extractVaultFromCandidate(parsed) {
+      if (!parsed || typeof parsed !== 'object') return null;
+
+      if (parsed.users && typeof parsed.users === 'object') {
+        const userKeys = Object.keys(parsed.users);
+        if (userKeys.length === 0) return null;
+        const migratedUsers = {};
+        userKeys.forEach(u => {
+          migratedUsers[u] = normalizeUserData(parsed.users[u]);
+        });
+        if (!migratedUsers.Guest) migratedUsers.Guest = cloneDefaultUserData();
+        const active = (typeof parsed.activeUser === 'string' && migratedUsers[parsed.activeUser])
+          ? parsed.activeUser
+          : (userKeys.find(k => k !== 'Guest') || 'Guest');
+        return { activeUser: active, users: migratedUsers };
+      }
+
+      if (parsed.profile || parsed.entries || parsed.meals || parsed.sleep) {
+        const singleUser = normalizeUserData(parsed);
+        return {
+          activeUser: 'Guest',
+          users: { Guest: singleUser }
+        };
+      }
+
+      return null;
+    }
+
+    function findAllLegacyCandidatePayloads() {
+      const candidates = [];
+
+      for (const oldKey of LEGACY_KEYS) {
+        try {
+          const raw = localStorage.getItem(oldKey);
+          if (raw) {
+            const parsed = stripUnsafeKeys(JSON.parse(raw));
+            const extracted = extractVaultFromCandidate(parsed);
+            if (extracted) candidates.push({ source: oldKey, vault: extracted });
+          }
+        } catch (e) {}
+      }
+
+      try {
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (!k || k === VAULT_STORAGE_KEY || LEGACY_KEYS.includes(k)) continue;
+          if (/focuspulse|study_optimizer|flow/i.test(k)) {
+            try {
+              const raw = localStorage.getItem(k);
+              if (raw && raw.startsWith('{')) {
+                const parsed = stripUnsafeKeys(JSON.parse(raw));
+                const extracted = extractVaultFromCandidate(parsed);
+                if (extracted) candidates.push({ source: k, vault: extracted });
+              }
+            } catch (e) {}
+          }
+        }
+      } catch (e) {}
+
+      try {
+        if (window.name && window.name.startsWith('FP_VAULT:')) {
+          const rawWin = window.name.slice('FP_VAULT:'.length);
+          const parsedWin = stripUnsafeKeys(JSON.parse(rawWin));
+          const extractedWin = extractVaultFromCandidate(parsedWin);
+          if (extractedWin) candidates.push({ source: 'window.name', vault: extractedWin });
+        }
+      } catch (e) {}
+
+      return candidates;
+    }
+
+    function isVaultEmptyDefault(v) {
+      if (!v || !v.users) return true;
+      const names = Object.keys(v.users);
+      if (names.length > 1 || (names.length === 1 && names[0] !== 'Guest')) return false;
+      const g = v.users.Guest;
+      if (!g) return true;
+      return (!g.entries || g.entries.length === 0) &&
+             (!g.profile || !g.profile.calibrationStops || g.profile.calibrationStops.length === 0) &&
+             (!g.profile || !g.profile.manualOverride);
+    }
+
+    function loadVault() {
+      const raw = readRawVaultString();
+      if (raw) {
+        try {
+          const parsed = stripUnsafeKeys(JSON.parse(raw));
+          const extracted = extractVaultFromCandidate(parsed);
+          if (extracted) {
+            if (isVaultEmptyDefault(extracted)) {
+              const legacyList = findAllLegacyCandidatePayloads();
+              const nonEmptyLegacy = legacyList.find(c => !isVaultEmptyDefault(c.vault));
+              if (nonEmptyLegacy) {
+                writeRawVaultString(JSON.stringify(nonEmptyLegacy.vault));
+                return nonEmptyLegacy.vault;
+              }
+            }
+            return extracted;
+          }
+        } catch (e) {}
+      }
+
+      const legacyCandidates = findAllLegacyCandidatePayloads();
+      if (legacyCandidates.length > 0) {
+        const best = legacyCandidates.find(c => !isVaultEmptyDefault(c.vault)) || legacyCandidates[0];
+        writeRawVaultString(JSON.stringify(best.vault));
+        return best.vault;
+      }
+
+      const freshVault = { activeUser: 'Guest', users: { Guest: cloneDefaultUserData() } };
+      writeRawVaultString(JSON.stringify(freshVault));
+      return freshVault;
+    }
+
+    function recoverLegacyBrowserStorage(notifyUser = false) {
+      const candidates = findAllLegacyCandidatePayloads();
+      const nonEmpty = candidates.find(c => !isVaultEmptyDefault(c.vault));
+      if (!nonEmpty) {
+        if (notifyUser) {
+          showQuietToast('No older version data found in this browser. Use "Import Past Data" to paste JSON.');
+        }
+        return false;
+      }
+
+      Object.keys(nonEmpty.vault.users).forEach(uName => {
+        const legacyUser = nonEmpty.vault.users[uName];
+        if (!vault.users[uName] || isVaultEmptyDefault({ activeUser: uName, users: { [uName]: vault.users[uName] } })) {
+          vault.users[uName] = legacyUser;
+        }
+      });
+
+      if (nonEmpty.vault.activeUser && vault.users[nonEmpty.vault.activeUser]) {
+        vault.activeUser = nonEmpty.vault.activeUser;
+      }
+      state = vault.users[vault.activeUser];
+      persistAppState();
+      syncInputsFromState();
+      renderAll();
+      renderSavedProfilesList();
+      if (notifyUser) {
+        showQuietToast(`Recovered progress for "${vault.activeUser}" from ${nonEmpty.source}!`);
+      }
+      return true;
+    }
+
+    let vault = loadVault();
+    let state = vault.users[vault.activeUser];
+
+    function persistAppState() {
+      vault.users[vault.activeUser] = state;
+      writeRawVaultString(JSON.stringify(vault));
+    }
+
+    // --- Wall-Clock Count-Up Stopwatch & Proportional Break Runtime ---
+    let runtime = {
+      mode: 'IDLE', // 'IDLE' | 'STUDY_UP' | 'BREAK_DOWN'
+      isRunning: false,
+      elapsedSeconds: 0,
+      breakRemainingSeconds: 0,
+      breakTotalSeconds: 0,
+      lastStudiedMinutes: 0,
+      lastTickTimestamp: null
+    };
+
+    let bgWorker = null;
+    let fallbackInterval = null;
+
+    function startBackgroundTicker() {
+      runtime.lastTickTimestamp = Date.now();
+      if (!bgWorker && window.Worker && window.Blob) {
+        try {
+          const workerCode = `
+            let timerId = null;
+            self.onmessage = function(e) {
+              if (e.data === 'start') {
+                if (timerId) clearInterval(timerId);
+                timerId = setInterval(() => self.postMessage('tick'), 250);
+              } else if (e.data === 'stop') {
+                if (timerId) clearInterval(timerId);
+                timerId = null;
+              }
+            };
+          `;
+          const blob = new Blob([workerCode], { type: 'application/javascript' });
+          bgWorker = new Worker(URL.createObjectURL(blob));
+          bgWorker.onmessage = () => syncClockFromWallTime();
+        } catch (err) {
+          bgWorker = null;
+        }
+      }
+      if (bgWorker) bgWorker.postMessage('start');
+      if (fallbackInterval) clearInterval(fallbackInterval);
+      fallbackInterval = setInterval(syncClockFromWallTime, 250);
+    }
+
+    function stopBackgroundTicker() {
+      if (bgWorker) bgWorker.postMessage('stop');
+      if (fallbackInterval) {
+        clearInterval(fallbackInterval);
+        fallbackInterval = null;
+      }
+      runtime.lastTickTimestamp = null;
+    }
+
+    function syncClockFromWallTime() {
+      if (!runtime.isRunning || !runtime.lastTickTimestamp) return;
+      const now = Date.now();
+      const deltaMs = now - runtime.lastTickTimestamp;
+      if (deltaMs < 200) return;
+
+      const deltaSeconds = Math.floor(deltaMs / 1000);
+      if (deltaSeconds <= 0) return;
+
+      runtime.lastTickTimestamp += deltaSeconds * 1000;
+
+      if (runtime.mode === 'STUDY_UP') {
+        runtime.elapsedSeconds += deltaSeconds;
+        updateDialDisplay();
+      } else if (runtime.mode === 'BREAK_DOWN') {
+        runtime.breakRemainingSeconds = Math.max(0, runtime.breakRemainingSeconds - deltaSeconds);
+        updateDialDisplay();
+        if (runtime.breakRemainingSeconds <= 0) {
+          completeBreakPhase();
+        }
+      }
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && runtime.isRunning) {
+        syncClockFromWallTime();
+      }
+    });
+
+    function toggleStopwatch() {
+      if (runtime.mode === 'BREAK_DOWN') {
+        if (runtime.isRunning) {
+          syncClockFromWallTime();
+          runtime.isRunning = false;
+          stopBackgroundTicker();
+        } else {
+          runtime.isRunning = true;
+          startBackgroundTicker();
+        }
+        updateDialDisplay();
+        return;
+      }
+
+      if (!runtime.isRunning) {
+        if (runtime.mode === 'IDLE') {
+          runtime.mode = 'STUDY_UP';
+          runtime.elapsedSeconds = 0;
+        }
+        runtime.isRunning = true;
+        startBackgroundTicker();
+        if (state.soundEnabled && typeof Tone !== 'undefined' && Tone.context.state !== 'running') {
+          Tone.start().catch(() => {});
+        }
+      } else {
+        syncClockFromWallTime();
+        runtime.isRunning = false;
+        stopBackgroundTicker();
+      }
+      updateDialDisplay();
+    }
+
+    function getCurrentTimeStrings(offsetMinutes = 0) {
+      const now = new Date(Date.now() + offsetMinutes * 60000);
+      const hh = String(now.getHours()).padStart(2, '0');
+      const mm = String(now.getMinutes()).padStart(2, '0');
+      const hourFloat = Number((now.getHours() + now.getMinutes() / 60).toFixed(2));
+      return { timeStr: `${hh}:${mm}`, hourFloat, dateKey: getLocalDateKey(now) };
+    }
+
+    function timeToHours(timeStr) {
+      if (!timeStr || !timeStr.includes(':')) return 12;
+      const [h, m] = timeStr.split(':').map(Number);
+      return h + (m / 60);
+    }
+
+    function hoursToTimeStr(hourFloat) {
+      const wrapped = ((hourFloat % 24) + 24) % 24;
+      const h = Math.floor(wrapped);
+      const m = Math.round((wrapped - h) * 60) % 60;
+      return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
+    }
+
+    function isHourInSleepWindow(hourFloat, sleepCfg = state.sleep) {
+      const bed = timeToHours(sleepCfg.bedtime || '23:15');
+      const wake = timeToHours(sleepCfg.wakeTime || '07:15');
+      if (bed > wake) {
+        return hourFloat >= bed || hourFloat < wake;
+      }
+      return hourFloat >= bed && hourFloat < wake;
+    }
+
+    function getSleepDurationHours(sleepCfg = state.sleep) {
+      const bed = timeToHours(sleepCfg.bedtime || '23:15');
+      const wake = timeToHours(sleepCfg.wakeTime || '07:15');
+      return bed > wake ? (24 - bed + wake) : Math.max(0, wake - bed);
+    }
+
+    // --- Sleep Quality & Two-Process Circadian Curve (Borbely, 1982; Van Dongen et al., 2003) ---
+    function computeSleepQualityMetrics(sleepCfg = state.sleep) {
+      const duration = getSleepDurationHours(sleepCfg);
+      const bed = timeToHours(sleepCfg.bedtime || '23:15');
+      const wake = timeToHours(sleepCfg.wakeTime || '07:15');
+
+      let durationPts = 60;
+      if (duration < 7.5) {
+        durationPts = Math.max(10, 60 - Math.pow(7.5 - duration, 1.35) * 14);
+      } else if (duration > 9.0) {
+        durationPts = Math.max(30, 60 - (duration - 9.0) * 10);
+      }
+
+      const bedNormalized = bed < 12 ? bed + 24 : bed;
+      const idealBed = 23.0;
+      const bedDiff = Math.abs(bedNormalized - idealBed);
+      const bedPts = Math.max(5, 25 - Math.max(0, bedDiff - 0.75) * 7);
+
+      const wakeDiff = Math.abs(wake - 7.25);
+      const wakePts = Math.max(3, 15 - Math.max(0, wakeDiff - 1.0) * 4.5);
+
+      const score = Math.round(Math.max(20, Math.min(100, durationPts + bedPts + wakePts)));
+      return { score, duration, bed, wake };
+    }
+
+    function computeSleepPredictedFocusAtHour(hourFloat, sleepCfg = state.sleep) {
+      const metrics = computeSleepQualityMetrics(sleepCfg);
+      if (isHourInSleepWindow(hourFloat, sleepCfg)) {
+        return 1.2;
+      }
+
+      const wake = metrics.wake;
+      const bed = metrics.bed;
+      const hoursSinceWake = (hourFloat - wake + 24) % 24;
+      const hoursUntilBed = (bed - hourFloat + 24) % 24;
+
+      const sleepCeiling = 5.2 + (metrics.score / 100) * 4.4;
+
+      let circadianFactor = 0.82;
+      if (hoursSinceWake < 1.0) {
+        circadianFactor = 0.62 + (hoursSinceWake * 0.28);
+      } else if (hoursSinceWake >= 1.0 && hoursSinceWake <= 4.5) {
+        const distFromPeak = Math.abs(hoursSinceWake - 2.6);
+        circadianFactor = 1.0 - (distFromPeak * 0.035);
+      } else if (hoursSinceWake > 4.5 && hoursSinceWake <= 8.5) {
+        const dipDepth = Math.sin(((hoursSinceWake - 4.5) / 4.0) * Math.PI);
+        circadianFactor = 0.88 - (dipDepth * 0.16);
+      } else if (hoursSinceWake > 8.5 && hoursSinceWake <= 12.5) {
+        const rebound = Math.sin(((hoursSinceWake - 8.5) / 4.0) * Math.PI);
+        circadianFactor = 0.84 + (rebound * 0.10);
+      } else {
+        circadianFactor = 0.76;
+      }
+
+      if (hoursUntilBed < 2.5) {
+        const taper = Math.max(0.45, hoursUntilBed / 2.5);
+        circadianFactor *= (0.65 + 0.35 * taper);
+      }
+
+      const mealCheck = isNearAnyMeal(hourFloat);
+      if (mealCheck.near) {
+        circadianFactor -= 0.07;
+      }
+
+      const rawScore = sleepCeiling * circadianFactor;
+      return Number(Math.max(1.2, Math.min(9.8, rawScore)).toFixed(2));
+    }
+
+    function isNearAnyMeal(hourFloat, mealsList = state.meals) {
+      for (const meal of mealsList) {
+        const mHour = timeToHours(meal.time);
+        const diff = hourFloat - mHour;
+        if (diff >= -0.25 && diff <= 1.25) {
+          return { near: true, mealName: meal.label, minsAfter: Math.round(diff * 60) };
+        }
+      }
+      return { near: false, mealName: '', minsAfter: 0 };
+    }
+
+    function computeEnduranceScore(studiedMins, baselineMins) {
+      const ratio = studiedMins / Math.max(15, baselineMins);
+      return Math.max(4, Math.min(10, Math.round(5 + ratio * 4)));
+    }
+
+    // --- Ultradian-Weighted Proportional Break Calculator (Kleitman, 1982; Ericsson et al., 1993) ---
+    function computeUltradianBreak(studiedMins, nearMeal = false) {
+      let basePct = 18;
+      if (studiedMins >= 90) {
+        basePct = 28;
+      } else if (studiedMins >= 60) {
+        basePct = 24;
+      } else if (studiedMins >= 35) {
+        basePct = 20;
+      }
+      const mealExtraPct = (state.smartBreakAdjustment && nearMeal) ? 5 : 0;
+      const totalPct = basePct + mealExtraPct;
+      const breakMins = Math.max(2, Math.round(studiedMins * (totalPct / 100)));
+      return { breakMins, breakPct: totalPct };
+    }
+
+    // --- 5-Session Personal Focus Average Engine ---
+    function recordCalibrationStop(studiedMins) {
+      const p = state.profile;
+      const cleanMins = Math.max(1, Math.min(240, Math.round(studiedMins)));
+      p.calibrationStops.push(cleanMins);
+      if (p.calibrationStops.length > 5) {
+        p.calibrationStops = p.calibrationStops.slice(-5);
+      }
+      p.manualOverride = false;
+
+      const sorted = [...p.calibrationStops].sort((a, b) => a - b);
+      const trimmed = sorted.length >= 4 ? sorted.slice(1) : sorted;
+      const avg = Math.round(trimmed.reduce((acc, v) => acc + v, 0) / trimmed.length);
+
+      p.savedOptimalMinutes = Math.max(10, Math.min(120, avg));
+      p.customTargetMinutes = p.savedOptimalMinutes;
+      p.isCalibrated = p.calibrationStops.length >= 5;
+
+      return {
+        stopCount: p.calibrationStops.length,
+        optimalMinutes: p.savedOptimalMinutes,
+        justCalibrated: p.calibrationStops.length === 5
+      };
+    }
+
+    function triggerLostFlowState() {
+      syncClockFromWallTime();
+      if (runtime.mode === 'BREAK_DOWN') {
+        showQuietToast('You are already in your recovery break.');
+        return;
+      }
+
+      const elapsedMins = Math.max(1, Math.round(runtime.elapsedSeconds / 60));
+      if (runtime.elapsedSeconds < 20) {
+        showQuietToast('Study for at least 1 minute first, or use "Set Goal / Log Past Time" to log a previous session.');
+        return;
+      }
+
+      finalizeFlowBlockAndStartBreak(elapsedMins);
+    }
+
+    function finalizeFlowBlockAndStartBreak(studiedMins) {
+      const stopTimeInfo = getCurrentTimeStrings(0);
+      const studyStartInfo = getCurrentTimeStrings(-studiedMins);
+      const mealStatus = isNearAnyMeal(stopTimeInfo.hourFloat);
+      const breakCalc = computeUltradianBreak(studiedMins, mealStatus.near);
+      const breakMins = breakCalc.breakMins;
+      const breakPct = breakCalc.breakPct;
+
+      const calibrationResult = recordCalibrationStop(studiedMins);
+      const taskName = (document.getElementById('session-intention').value || '').trim() || 'Study Session';
+      const enduranceScore = computeEnduranceScore(studiedMins, calibrationResult.optimalMinutes);
+
+      state.entries.push({
+        id: Date.now(),
+        dateKey: studyStartInfo.dateKey,
+        timeStr: studyStartInfo.timeStr,
+        hourFloat: studyStartInfo.hourFloat,
+        durationMins: studiedMins,
+        focusScore: enduranceScore,
+        isFocused: true,
+        type: 'STUDY',
+        task: taskName,
+        note: `${studyStartInfo.timeStr}-${stopTimeInfo.timeStr} • Focused for ${studiedMins}m (Session ${calibrationResult.stopCount}/5 • Avg: ${calibrationResult.optimalMinutes}m)`
+      });
+
+      state.entries.push({
+        id: Date.now() + 1,
+        dateKey: stopTimeInfo.dateKey,
+        timeStr: stopTimeInfo.timeStr,
+        hourFloat: stopTimeInfo.hourFloat,
+        durationMins: breakMins,
+        focusScore: enduranceScore,
+        isFocused: false,
+        type: 'BREAK',
+        task: `${breakPct}% Recovery Break`,
+        note: `${stopTimeInfo.timeStr} • ${breakMins}m break (${breakPct}% of ${studiedMins}m studied; counted toward daily study total)`
+      });
+
+      persistAppState();
+      pushCompletedSessionToGoogleCalendar(taskName, studiedMins, breakMins);
+      beginBreakCountdown(breakMins, studiedMins, breakPct, calibrationResult);
+    }
+
+    function beginBreakCountdown(breakMins, studiedMins, breakPct, calibrationResult) {
+      runtime.mode = 'BREAK_DOWN';
+      runtime.isRunning = true;
+      runtime.elapsedSeconds = 0;
+      runtime.lastStudiedMinutes = studiedMins;
+      runtime.breakTotalSeconds = breakMins * 60;
+      runtime.breakRemainingSeconds = breakMins * 60;
+
+      // Rotate to a fresh research-backed study tip on every break
+      advanceFlowTip(false);
+
+      startBackgroundTicker();
+      renderAll();
+
+      if (calibrationResult.justCalibrated) {
+        showQuietToast(`5/5 sessions logged! Focus average set to ${calibrationResult.optimalMinutes}m. Starting ${breakMins}m (${breakPct}%) break.`);
+      } else {
+        showQuietToast(`Logged ${studiedMins}m session (${calibrationResult.stopCount}/5). Starting ${breakMins}m (${breakPct}%) break.`);
+      }
+    }
+
+    function completeBreakPhase() {
+      stopBackgroundTicker();
+      runtime.mode = 'IDLE';
+      runtime.isRunning = false;
+      runtime.elapsedSeconds = 0;
+      runtime.breakRemainingSeconds = 0;
+
+      playGentleChime();
+      renderAll();
+      showQuietToast('Break finished. Press "Start Studying" whenever you are ready for your next block.');
+    }
+
+    // --- Manual Study Time Target, Direct Personal Average & Legacy Data Import ---
+    function openCustomAdjustModal() {
+      document.getElementById('custom-adjust-panel').classList.remove('hidden');
+      document.getElementById('input-custom-target').value = state.profile.customTargetMinutes || state.profile.savedOptimalMinutes || 35;
+    }
+
+    function closeCustomAdjustModal() {
+      document.getElementById('custom-adjust-panel').classList.add('hidden');
+    }
+
+    function submitNewStudyTarget(e) {
+      e.preventDefault();
+      const val = parseInt(document.getElementById('input-custom-target').value, 10);
+      if (isNaN(val) || val < 5 || val > 240) return;
+      state.profile.customTargetMinutes = val;
+      persistAppState();
+      closeCustomAdjustModal();
+      renderAll();
+      showQuietToast(`Study goal ring set to ${val} minutes.`);
+    }
+
+    function submitManualFlowStop(e) {
+      e.preventDefault();
+      const val = parseInt(document.getElementById('input-manual-stop').value, 10);
+      if (isNaN(val) || val < 1 || val > 240) return;
+      document.getElementById('input-manual-stop').value = '';
+      closeCustomAdjustModal();
+      finalizeFlowBlockAndStartBreak(val);
+    }
+
+    function saveDirectPersonalEstimate(e) {
+      e.preventDefault();
+      const val = parseInt(document.getElementById('input-direct-baseline').value, 10);
+      if (isNaN(val) || val < 5 || val > 240) {
+        showQuietToast('Enter a valid personal study estimate between 5 and 240 minutes.');
+        return;
+      }
+      state.profile.savedOptimalMinutes = val;
+      state.profile.customTargetMinutes = val;
+      state.profile.isCalibrated = true;
+      state.profile.manualOverride = true;
+      persistAppState();
+      document.getElementById('input-direct-baseline').value = '';
+      renderAll();
+      showQuietToast(`Personal focus average saved at ${val} minutes.`);
+    }
+
+    function applyPredictedTarget() {
+      const pred = getNextSessionPrediction();
+      state.profile.customTargetMinutes = pred.studyMins;
+      persistAppState();
+      renderAll();
+      showQuietToast(`Stopwatch goal ring updated to ${pred.studyMins} minutes for ${pred.windowLabel}.`);
+    }
+
+    function openLegacyImportModal() {
+      document.getElementById('legacy-import-modal').classList.remove('hidden');
+    }
+
+    function closeLegacyImportModal() {
+      document.getElementById('legacy-import-modal').classList.add('hidden');
+    }
+
+    function handleLegacyDataImport(e) {
+      e.preventDefault();
+      const rawText = (document.getElementById('legacy-data-textarea').value || '').trim();
+      if (!rawText) return;
+      if (rawText.length > 500000) {
+        showQuietToast('Pasted data is too large (max 500 KB).');
+        return;
+      }
+
+      if (rawText.startsWith('{')) {
+        try {
+          const parsed = stripUnsafeKeys(JSON.parse(rawText));
+          if (parsed && parsed.users && typeof parsed.users === 'object') {
+            const firstKey = parsed.activeUser && parsed.users[parsed.activeUser] ? parsed.activeUser : Object.keys(parsed.users)[0];
+            if (firstKey && parsed.users[firstKey]) {
+              state = normalizeUserData(parsed.users[firstKey]);
+              persistAppState();
+              closeLegacyImportModal();
+              document.getElementById('legacy-data-textarea').value = '';
+              renderAll();
+              showQuietToast('Imported full profile & study logs from previous version!');
+              return;
+            }
+          }
+          if (parsed && (parsed.profile || parsed.entries || parsed.meals)) {
+            state = normalizeUserData(parsed);
+            persistAppState();
+            closeLegacyImportModal();
+            document.getElementById('legacy-data-textarea').value = '';
+            renderAll();
+            showQuietToast('Imported previous profile data!');
+            return;
+          }
+        } catch (err) {}
+      }
+
+      const nums = rawText
+        .split(/[\s,;]+/)
+        .map(s => parseInt(s, 10))
+        .filter(n => !isNaN(n) && n >= 1 && n <= 240);
+
+      if (nums.length === 0) {
+        showQuietToast('Could not find valid minute values (e.g. "28, 34, 35") or valid JSON.');
+        return;
+      }
+
+      nums.slice(-5).forEach(mins => recordCalibrationStop(mins));
+      persistAppState();
+      closeLegacyImportModal();
+      document.getElementById('legacy-data-textarea').value = '';
+      renderAll();
+      showQuietToast(`Imported ${Math.min(5, nums.length)} past sessions! Focus average set to ${state.profile.savedOptimalMinutes}m.`);
+    }
+
+    // --- Circadian, Sleep, Meal & Historical Log Predictor ---
+    function evaluateCircadianWindow(hourFloat) {
+      const wake = timeToHours(state.sleep.wakeTime || '07:15');
+      const bed = timeToHours(state.sleep.bedtime || '23:15');
+      const sleepHours = getSleepDurationHours();
+      const inSleep = isHourInSleepWindow(hourFloat);
+
+      if (inSleep) {
+        return {
+          multiplier: 0.45,
+          quality: 'Sleep Window',
+          shortReason: 'Configured sleep window; rest takes priority over studying.'
+        };
+      }
+
+      const hoursSinceWake = (hourFloat - wake + 24) % 24;
+      const hoursUntilBed = (bed - hourFloat + 24) % 24;
+
+      let multiplier = 1.0;
+      let quality = 'Steady Focus Window';
+      let reasons = [];
+
+      if (sleepHours < 6.5) {
+        multiplier -= 0.12;
+        reasons.push(`short sleep (${sleepHours.toFixed(1)}h) lowers stamina`);
+      } else if (sleepHours >= 7.5 && sleepHours <= 9.0) {
+        multiplier += 0.04;
+      }
+
+      if (hoursSinceWake < 0.75) {
+        multiplier -= 0.25;
+        quality = 'Morning Warm-Up';
+        reasons.push('within 45m of waking (sleep inertia clearing)');
+      } else if (hoursSinceWake >= 1.5 && hoursSinceWake <= 4.5) {
+        multiplier += 0.16;
+        quality = 'Morning Alertness Peak';
+        reasons.push('post-wake morning alertness peak');
+      } else if (hoursSinceWake > 6.5 && hoursSinceWake <= 9.0) {
+        multiplier -= 0.12;
+        quality = 'Afternoon Dip';
+        reasons.push('natural mid-afternoon energy dip');
+      } else if (hoursSinceWake > 9.0 && hoursSinceWake <= 12.0) {
+        multiplier += 0.07;
+        quality = 'Late-Afternoon Rebound';
+        reasons.push('late-afternoon alertness rebound');
+      }
+
+      if (hoursUntilBed <= 2.0) {
+        multiplier -= 0.24;
+        quality = 'Evening Wind-Down';
+        reasons.push('within 2h of bedtime (melatonin onset)');
+      }
+
+      const mealCheck = isNearAnyMeal(hourFloat);
+      if (mealCheck.near) {
+        multiplier -= 0.18;
+        quality = `Post-${mealCheck.mealName} Digestion`;
+        reasons.push(`near ${mealCheck.mealName} (${mealCheck.minsAfter >= 0 ? mealCheck.minsAfter + 'm after' : 'right before'})`);
+      }
+
+      const pastStudyLogs = (state.entries || []).filter(e => e.type === 'STUDY');
+      const nearbyLogs = pastStudyLogs.filter(e => {
+        const diff = Math.abs(e.hourFloat - hourFloat);
+        return Math.min(diff, 24 - diff) <= 1.5;
+      });
+
+      if (nearbyLogs.length > 0) {
+        const avgLoggedMins = nearbyLogs.reduce((acc, e) => acc + e.durationMins, 0) / nearbyLogs.length;
+        const baseline = state.profile.savedOptimalMinutes || 35;
+        const histRatio = Math.max(0.75, Math.min(1.25, avgLoggedMins / baseline));
+        multiplier = (multiplier * 0.65) + (histRatio * 0.35);
+        reasons.push(`past sessions around this hour averaged ${Math.round(avgLoggedMins)}m`);
+      }
+
+      multiplier = Math.max(0.50, Math.min(1.30, multiplier));
+      return {
+        multiplier,
+        quality,
+        shortReason: reasons.length > 0 ? reasons.join('; ') : 'Balanced alertness window'
+      };
+    }
+
+    function findPeakStudyPeriodToday() {
+      const wake = timeToHours(state.sleep.wakeTime || '07:15');
+      const baseline = state.profile.savedOptimalMinutes || 35;
+      let bestStart = (wake + 2.0) % 24;
+      let bestScore = -1;
+      let bestInfo = null;
+
+      for (let step = 0; step < 48; step++) {
+        const h = step * 0.5;
+        if (isHourInSleepWindow(h)) continue;
+        const evalA = evaluateCircadianWindow(h);
+        const evalB = evaluateCircadianWindow((h + 1.0) % 24);
+        const avgMult = (evalA.multiplier + evalB.multiplier) / 2;
+        if (avgMult > bestScore) {
+          bestScore = avgMult;
+          bestStart = h;
+          bestInfo = evalA;
+        }
+      }
+
+      const peakEnd = (bestStart + 2.0) % 24;
+      const peakDuration = Math.max(15, Math.min(120, Math.round(baseline * bestScore)));
+      return {
+        windowLabel: `${hoursToTimeStr(bestStart)} - ${hoursToTimeStr(peakEnd)}`,
+        optimalDuration: peakDuration,
+        quality: bestInfo ? bestInfo.quality : 'Peak Energy Window',
+        startHourFloat: bestStart
+      };
+    }
+
+    function getNextSessionPrediction() {
+      const baseOptimal = state.profile.savedOptimalMinutes || 35;
+      const nowInfo = getCurrentTimeStrings();
+      const peakPeriod = findPeakStudyPeriodToday();
+
+      let targetStartHour = nowInfo.hourFloat;
+      let windowLabel = 'Starting now';
+      if (isHourInSleepWindow(nowInfo.hourFloat)) {
+        targetStartHour = peakPeriod.startHourFloat;
+        windowLabel = `After wake (${hoursToTimeStr(targetStartHour)})`;
+      }
+
+      const currentEval = evaluateCircadianWindow(targetStartHour);
+      let recommendedStudy = Math.max(10, Math.min(120, Math.round(baseOptimal * currentEval.multiplier)));
+
+      const nearMeal = isNearAnyMeal(targetStartHour).near;
+      const breakCalc = computeUltradianBreak(recommendedStudy, nearMeal);
+
+      return {
+        studyMins: recommendedStudy,
+        breakMins: breakCalc.breakMins,
+        breakPct: breakCalc.breakPct,
+        windowLabel,
+        startHourFloat: targetStartHour,
+        windowQuality: currentEval.quality,
+        explanation: `Adjusted from your ${baseOptimal}m average (${Math.round(currentEval.multiplier * 100)}% energy): ${currentEval.shortReason}.`,
+        peakPeriod
+      };
+    }
+
+    function computeStudyPeriodTotals() {
+      const now = new Date();
+      const todayKey = getLocalDateKey(now);
+      const currentYear = now.getFullYear();
+
+      const weekStart = new Date(now.getFullYear(), now.getMonth(), now.getDate() - now.getDay());
+      weekStart.setHours(0, 0, 0, 0);
+
+      let dayMins = 0;
+      let weekMins = 0;
+      let yearMins = 0;
+
+      (state.entries || []).forEach(entry => {
+        const dur = Number(entry.durationMins) || 0;
+        const dKey = entry.dateKey || todayKey;
+        const entryDate = parseLocalDateKey(dKey);
+
+        if (dKey === todayKey) {
+          dayMins += dur;
+        }
+        if (entryDate >= weekStart && entryDate <= now) {
+          weekMins += dur;
+        }
+        if (entryDate.getFullYear() === currentYear) {
+          yearMins += dur;
+        }
+      });
+
+      return { dayMins, weekMins, yearMins, todayKey };
+    }
+
+    // --- UI Rendering ---
+    function renderAll() {
+      updateDialDisplay();
+      updatePredictionAndCalibrationCards();
+      render24HourRhythmChart();
+      renderStudyHeatmap();
+      renderTodoList();
+      renderDayLogList();
+      syncGoogleSyncUI();
+    }
+
+    function formatStopwatchTime(totalSecs) {
+      const hrs = Math.floor(totalSecs / 3600);
+      const mins = Math.floor((totalSecs % 3600) / 60);
+      const secs = totalSecs % 60;
+      if (hrs > 0) {
+        return `${hrs}:${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+      }
+      return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+
+    function getFlowStageLabel(elapsedSecs, isRunning) {
+      if (!isRunning && elapsedSecs === 0) return 'Stage: Ready';
+      const mins = elapsedSecs / 60;
+      if (mins < 12) return 'Stage: Settling In (0-12m)';
+      if (mins < 45) return 'Stage: Deep Focus (12-45m)';
+      if (mins < 90) return 'Stage: Extended Focus (45-90m)';
+      return 'Stage: 90m+ Rest Recommended';
+    }
+
+    function updateDialDisplay() {
+      const displayEl = document.getElementById('timer-display');
+      const ringEl = document.getElementById('dial-progress-ring');
+      const dialShell = document.getElementById('dial-shell');
+      const phaseLabel = document.getElementById('phase-label');
+      const phaseDot = document.getElementById('phase-dot');
+      const stageBadge = document.getElementById('flow-stage-badge');
+      const eyebrow = document.getElementById('dial-eyebrow');
+      const subtext = document.getElementById('timer-subtext');
+      const btnPrimary = document.getElementById('btn-primary-action');
+      const btnLostFlow = document.getElementById('btn-lost-flow');
+
+      const circumference = 678.58;
+      let elapsedMins = Math.floor(runtime.elapsedSeconds / 60);
+      const nowInfo = getCurrentTimeStrings();
+      const nearMeal = isNearAnyMeal(nowInfo.hourFloat).near;
+      let earnedBreak = runtime.elapsedSeconds >= 20
+        ? computeUltradianBreak(Math.max(1, Math.round(runtime.elapsedSeconds / 60)), nearMeal).breakMins
+        : 0;
+
+      if (runtime.mode === 'BREAK_DOWN') {
+        const timeText = formatStopwatchTime(runtime.breakRemainingSeconds);
+        displayEl.textContent = timeText;
+        document.title = `${timeText} Break • Focus Optimizer`;
+
+        const progress = runtime.breakTotalSeconds > 0
+          ? 1 - (runtime.breakRemainingSeconds / runtime.breakTotalSeconds)
+          : 1;
+        ringEl.style.strokeDashoffset = circumference * (1 - Math.max(0, Math.min(1, progress)));
+        ringEl.style.stroke = '#C85A32';
+
+        phaseLabel.textContent = 'Recovery Break';
+        phaseDot.className = 'w-2 h-2 rounded-full bg-terracotta';
+        if (stageBadge) stageBadge.textContent = 'Stage: Mental Recovery';
+        eyebrow.textContent = 'Break Remaining';
+        subtext.textContent = `Earned from ${runtime.lastStudiedMinutes}m of focused study`;
+        dialShell.classList.remove('flow-ring-active');
+
+        btnPrimary.textContent = runtime.isRunning ? 'Pause Break' : 'Resume Break';
+        btnPrimary.className = 'tactile-btn px-7 py-3 rounded-full bg-terracotta hover:bg-[#B24E29] text-paper font-medium text-sm shadow-xs cursor-pointer';
+        btnLostFlow.classList.add('opacity-45', 'pointer-events-none');
+      } else {
+        const timeText = formatStopwatchTime(runtime.elapsedSeconds);
+        displayEl.textContent = timeText;
+        document.title = runtime.isRunning ? `${timeText} Studying • Focus Optimizer` : 'Focus Optimizer - Count-Up Study Timer & Daily Energy Tracker';
+
+        const goalSeconds = (state.profile.customTargetMinutes || state.profile.savedOptimalMinutes || 35) * 60;
+        const progress = Math.min(1, runtime.elapsedSeconds / Math.max(60, goalSeconds));
+        ringEl.style.strokeDashoffset = circumference * (1 - progress);
+        ringEl.style.stroke = '#3A6B56';
+
+        phaseLabel.textContent = runtime.isRunning ? 'Studying (Counting Up)' : 'Count-Up Study Timer';
+        phaseDot.className = runtime.isRunning ? 'w-2 h-2 rounded-full bg-sage animate-pulse' : 'w-2 h-2 rounded-full bg-sage';
+        if (stageBadge) stageBadge.textContent = getFlowStageLabel(runtime.elapsedSeconds, runtime.isRunning);
+        eyebrow.textContent = `Goal Ring: ${Math.round(goalSeconds / 60)}m`;
+        subtext.textContent = runtime.isRunning
+          ? 'Tap "Lost Focus" whenever your attention fades'
+          : 'Counts up freely until your focus fades';
+
+        if (runtime.isRunning) {
+          dialShell.classList.add('flow-ring-active');
+          btnPrimary.textContent = 'Pause Stopwatch';
+          btnPrimary.className = 'tactile-btn px-7 py-3 rounded-full bg-ink hover:bg-ink/90 text-paper font-medium text-sm shadow-xs cursor-pointer';
+        } else {
+          dialShell.classList.remove('flow-ring-active');
+          btnPrimary.textContent = runtime.elapsedSeconds > 0 ? 'Resume Studying' : 'Start Studying';
+          btnPrimary.className = 'tactile-btn px-7 py-3 rounded-full bg-sage hover:bg-[#2F5846] text-paper font-medium text-sm shadow-xs cursor-pointer';
+        }
+        btnLostFlow.classList.remove('opacity-45', 'pointer-events-none');
+      }
+
+      document.getElementById('stat-current-block').textContent = `${elapsedMins} min`;
+      document.getElementById('stat-earned-break').textContent = `${earnedBreak} min`;
+
+      const totals = computeStudyPeriodTotals();
+      document.getElementById('stat-day-total').textContent = formatMinutesCompact(totals.dayMins);
+      document.getElementById('stat-week-total').textContent = formatMinutesCompact(totals.weekMins);
+      document.getElementById('stat-year-total').textContent = formatMinutesCompact(totals.yearMins);
+
+      const stopCount = state.profile.calibrationStops.length;
+      document.getElementById('calibration-badge').textContent = state.profile.manualOverride
+        ? `Custom Average: ${state.profile.savedOptimalMinutes}m`
+        : (stopCount >= 5 ? `Calibrated (5/5 sessions)` : `Calibration: ${stopCount} / 5 sessions`);
+    }
+
+    function updatePredictionAndCalibrationCards() {
+      const pred = getNextSessionPrediction();
+      document.getElementById('prediction-headline').innerHTML =
+        `Study ${pred.studyMins}m <span class="text-muted text-lg">&rarr; ${pred.breakMins}m break</span>`;
+      document.getElementById('prediction-time-pill').textContent = pred.windowLabel;
+      document.getElementById('prediction-window-badge').textContent = pred.windowQuality;
+      document.getElementById('prediction-reason').textContent = pred.explanation;
+
+      document.getElementById('peak-period-window').textContent = pred.peakPeriod.windowLabel;
+      document.getElementById('peak-period-detail').textContent =
+        `Suggested block: ${pred.peakPeriod.optimalDuration} min • ${pred.peakPeriod.quality}`;
+
+      const stops = state.profile.calibrationStops;
+      const stopCount = stops.length;
+      const lockBadge = document.getElementById('profile-lock-badge');
+      const durDisplay = document.getElementById('profile-duration-display');
+      const expEl = document.getElementById('profile-explanation');
+
+      durDisplay.textContent = `${state.profile.savedOptimalMinutes} min average`;
+
+      if (state.profile.manualOverride) {
+        lockBadge.textContent = 'Custom';
+        lockBadge.className = 'text-[11px] px-2.5 py-0.5 rounded-full bg-sage/15 text-sage font-semibold';
+        expEl.textContent = `Manually saved at ${state.profile.savedOptimalMinutes}m. Future sessions will continue refining this average.`;
+      } else if (stopCount >= 5) {
+        lockBadge.textContent = '5 / 5 Ready';
+        lockBadge.className = 'text-[11px] px-2.5 py-0.5 rounded-full bg-sage/15 text-sage font-semibold';
+        expEl.textContent = `Calculated from your last 5 sessions (${stops.join('m, ')}m). Future sessions update this automatically.`;
+      } else {
+        lockBadge.textContent = `${stopCount} / 5`;
+        lockBadge.className = 'text-[11px] px-2.5 py-0.5 rounded-full bg-paper border border-hairline text-muted font-medium';
+        expEl.textContent = stopCount > 0
+          ? `Logged sessions: ${stops.join('m, ')}m. ${5 - stopCount} more session${5 - stopCount === 1 ? '' : 's'} to finish calibrating, or set your own below.`
+          : 'Tap Lost Focus across 5 sessions to find your personal focus average, or enter your own estimate below.';
+      }
+
+      const dotsContainer = document.getElementById('calibration-dots');
+      dotsContainer.innerHTML = [0, 1, 2, 3, 4].map(idx => {
+        const filled = idx < stopCount;
+        const val = filled ? `${stops[idx]}m` : `${idx + 1}`;
+        return `<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold tabular-nums ${filled ? 'bg-sage text-paper' : 'bg-paper border border-hairline text-muted'}">${val}</span>`;
+      }).join('');
+    }
+
+    function render24HourRhythmChart() {
+      const svg = document.getElementById('rhythm-svg');
+      if (!svg) return;
+      const W = 840, H = 250;
+      const padL = 44, padR = 20, padT = 24, padB = 34;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+
+      const xForHour = (h) => padL + (Math.max(0, Math.min(24, h)) / 24) * plotW;
+      const yForScore = (s) => padT + plotH - ((Math.max(1, Math.min(10, s)) - 1) / 9) * plotH;
+
+      let out = '';
+
+      const bed = timeToHours(state.sleep.bedtime || '23:15');
+      const wake = timeToHours(state.sleep.wakeTime || '07:15');
+      if (bed > wake) {
+        const w1 = xForHour(wake) - xForHour(0);
+        const w2 = xForHour(24) - xForHour(bed);
+        out += `<rect x="${xForHour(0)}" y="${padT}" width="${w1}" height="${plotH}" fill="#E4DFD5" opacity="0.45" />`;
+        out += `<rect x="${xForHour(bed)}" y="${padT}" width="${w2}" height="${plotH}" fill="#E4DFD5" opacity="0.45" />`;
+      } else {
+        const ws = xForHour(wake) - xForHour(bed);
+        out += `<rect x="${xForHour(bed)}" y="${padT}" width="${ws}" height="${plotH}" fill="#E4DFD5" opacity="0.45" />`;
+      }
+
+      [1, 4, 7, 10].forEach(score => {
+        const y = yForScore(score);
+        out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#EAE5DC" stroke-width="1" />`;
+        out += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="#68645E" font-size="11">${score}</text>`;
+      });
+
+      const todayKey = getLocalDateKey(new Date());
+      const todayEntries = state.entries.filter(e => (e.dateKey || todayKey) === todayKey);
+      const sortedEntries = [...todayEntries].sort((a, b) => a.hourFloat - b.hourFloat);
+      sortedEntries.forEach(entry => {
+        const x1 = xForHour(entry.hourFloat);
+        const x2 = xForHour(entry.hourFloat + (entry.durationMins / 60));
+        const w = Math.max(4, x2 - x1);
+        const isBreak = entry.type === 'BREAK';
+        out += `<rect x="${x1}" y="${padT}" width="${w}" height="${plotH}" rx="4" fill="${isBreak ? '#C85A32' : '#3A6B56'}" opacity="${isBreak ? '0.14' : '0.18'}" />`;
+      });
+
+      state.meals.forEach(meal => {
+        const h = timeToHours(meal.time);
+        const x = xForHour(h);
+        out += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${padT + plotH}" stroke="#C85A32" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.7" />`;
+        out += `<circle cx="${x}" cy="${padT + 6}" r="3.5" fill="#C85A32" />`;
+        out += `<text x="${x}" y="${padT - 7}" text-anchor="middle" fill="#C85A32" font-size="10" font-weight="600">${escapeHtml(meal.label)}</text>`;
+      });
+
+      const nowInfo = getCurrentTimeStrings();
+      const nowX = xForHour(nowInfo.hourFloat);
+      out += `<line x1="${nowX}" y1="${padT}" x2="${nowX}" y2="${padT + plotH}" stroke="#1C1B18" stroke-width="1" stroke-dasharray="2 2" opacity="0.45" />`;
+
+      const sleepMetrics = computeSleepQualityMetrics(state.sleep);
+      const sleepBadgeEl = document.getElementById('chart-sleep-score-badge');
+      if (sleepBadgeEl) {
+        sleepBadgeEl.textContent = `Sleep: ${sleepMetrics.score}/100`;
+      }
+
+      let sleepCurveD = '';
+      let peakHour = 10;
+      let peakVal = -1;
+      const curveSteps = 96;
+      for (let i = 0; i <= curveSteps; i++) {
+        const hr = (i / curveSteps) * 24;
+        const val = computeSleepPredictedFocusAtHour(hr, state.sleep);
+        const cx = xForHour(hr);
+        const cy = yForScore(val);
+        sleepCurveD += (i === 0 ? `M ${cx.toFixed(1)} ${cy.toFixed(1)}` : ` L ${cx.toFixed(1)} ${cy.toFixed(1)}`);
+        if (!isHourInSleepWindow(hr, state.sleep) && val > peakVal) {
+          peakVal = val;
+          peakHour = hr;
+        }
+      }
+
+      out += `<path d="${sleepCurveD}" fill="none" stroke="#B6802E" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.88" />`;
+
+      const peakX = xForHour(peakHour);
+      const peakY = yForScore(peakVal);
+      const peakTimeLabel = hoursToTimeStr(peakHour);
+      out += `<circle cx="${peakX.toFixed(1)}" cy="${peakY.toFixed(1)}" r="5" fill="#B6802E" stroke="#FDFBF7" stroke-width="1.5" />`;
+      out += `<text x="${peakX.toFixed(1)}" y="${Math.max(padT + 12, peakY - 9).toFixed(1)}" text-anchor="middle" fill="#B6802E" font-size="10" font-weight="700">Peak ${peakTimeLabel} (${peakVal.toFixed(1)})</text>`;
+
+      if (sortedEntries.length > 0) {
+        let pathD = '';
+        sortedEntries.forEach((pt, idx) => {
+          const cx = xForHour(pt.hourFloat);
+          const cy = yForScore(pt.focusScore);
+          pathD += (idx === 0 ? `M ${cx} ${cy}` : ` L ${cx} ${cy}`);
+        });
+        out += `<path d="${pathD}" fill="none" stroke="#1C1B18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />`;
+
+        sortedEntries.forEach((pt, idx) => {
+          const cx = xForHour(pt.hourFloat);
+          const cy = yForScore(pt.focusScore);
+          const fill = pt.type === 'BREAK' ? '#C85A32' : '#3A6B56';
+          out += `
+            <g class="cursor-pointer" onclick="inspectEntry(${idx})">
+              <circle cx="${cx}" cy="${cy}" r="9" fill="transparent" />
+              <circle cx="${cx}" cy="${cy}" r="4.5" fill="${fill}" stroke="#FDFBF7" stroke-width="1.5" />
+            </g>
+          `;
+        });
+      }
+
+      for (let h = 0; h <= 24; h += 3) {
+        const x = xForHour(h);
+        const label = h === 24 ? '24:00' : `${String(h).padStart(2, '0')}:00`;
+        out += `<text x="${x}" y="${H - 10}" text-anchor="middle" fill="#68645E" font-size="11">${label}</text>`;
+      }
+
+      svg.innerHTML = out;
+    }
+
+    function inspectEntry(sortedIdx) {
+      const todayKey = getLocalDateKey(new Date());
+      const todayEntries = state.entries.filter(e => (e.dateKey || todayKey) === todayKey);
+      const sorted = [...todayEntries].sort((a, b) => a.hourFloat - b.hourFloat);
+      const item = sorted[sortedIdx];
+      if (!item) return;
+      document.getElementById('timeline-inspector').innerHTML = `
+        <span class="text-ink font-medium">${escapeHtml(item.timeStr)} - ${escapeHtml(item.task)} (${item.durationMins}m)</span>
+        <span class="text-xs text-muted">${escapeHtml(item.note)}</span>
+      `;
+    }
+
+    // --- Sleep & Meal Schedule Handlers (Live Graph & Predictor Sync) ---
+    function autoSaveSleepSchedule() {
+      const bedEl = document.getElementById('sleep-bedtime');
+      const wakeEl = document.getElementById('sleep-waketime');
+      if (!bedEl || !wakeEl) return;
+
+      state.sleep.bedtime = bedEl.value || '23:15';
+      state.sleep.wakeTime = wakeEl.value || '07:15';
+
+      const metrics = computeSleepQualityMetrics(state.sleep);
+      const badge = document.getElementById('sleep-duration-badge');
+      if (badge) {
+        badge.textContent = `${metrics.duration.toFixed(1)}h sleep • Score ${metrics.score}/100`;
+      }
+
+      persistAppState();
+      updatePredictionAndCalibrationCards();
+      render24HourRhythmChart();
+    }
+
+    function renderMealsList() {
+      const container = document.getElementById('meals-list-container');
+      if (!container) return;
+
+      if (!state.meals || state.meals.length === 0) {
+        container.innerHTML = `<div class="text-xs text-muted bg-alabaster p-3 rounded-xl border border-hairline">No meals set. Add a meal below to factor digestion dips into your focus curve.</div>`;
+        return;
+      }
+
+      container.innerHTML = state.meals.map(meal => `
+        <div class="bg-alabaster px-3 py-2 rounded-xl border border-hairline flex items-center justify-between gap-2 text-xs">
+          <input
+            type="text"
+            maxlength="40"
+            value="${escapeHtml(meal.label)}"
+            oninput="updateMealLabel('${escapeHtml(meal.id)}', this.value)"
+            onchange="updateMealLabel('${escapeHtml(meal.id)}', this.value)"
+            aria-label="Meal name"
+            class="flex-1 min-w-0 bg-transparent border-b border-transparent focus:border-sage focus:outline-none text-ink font-medium py-0.5"
+          />
+          <input
+            type="time"
+            value="${escapeHtml(meal.time)}"
+            oninput="updateMealTime('${escapeHtml(meal.id)}', this.value)"
+            onchange="updateMealTime('${escapeHtml(meal.id)}', this.value)"
+            aria-label="Meal time"
+            class="bg-paper border border-hairline focus:border-sage focus:outline-none rounded-lg px-2 py-1 text-ink tabular-nums"
+          />
+          <button
+            type="button"
+            onclick="removeMeal('${escapeHtml(meal.id)}')"
+            class="text-muted hover:text-terracotta px-1.5 py-1 rounded transition"
+            title="Remove meal"
+          >&#10005;</button>
+        </div>
+      `).join('');
+    }
+
+    function addNewMeal(e) {
+      e.preventDefault();
+      const labelInput = document.getElementById('input-new-meal-label');
+      const timeInput = document.getElementById('input-new-meal-time');
+      const label = sanitizeCleanText(labelInput.value, 40, 'Meal');
+      const time = (timeInput.value && /^\d{2}:\d{2}$/.test(timeInput.value)) ? timeInput.value : '12:00';
+
+      state.meals.push({
+        id: 'meal_' + Date.now(),
+        label,
+        time
+      });
+      state.meals.sort((a, b) => timeToHours(a.time) - timeToHours(b.time));
+
+      labelInput.value = '';
+      persistAppState();
+      renderMealsList();
+      updatePredictionAndCalibrationCards();
+      render24HourRhythmChart();
+      flashMealSaveStatus();
+    }
+
+    function updateMealLabel(mealId, newLabel) {
+      const meal = state.meals.find(m => m.id === mealId);
+      if (!meal) return;
+      meal.label = sanitizeCleanText(newLabel, 40, 'Meal');
+      persistAppState();
+      updatePredictionAndCalibrationCards();
+      render24HourRhythmChart();
+      flashMealSaveStatus();
+    }
+
+    function updateMealTime(mealId, newTime) {
+      const meal = state.meals.find(m => m.id === mealId);
+      if (!meal || !/^\d{2}:\d{2}$/.test(newTime)) return;
+      meal.time = newTime;
+      state.meals.sort((a, b) => timeToHours(a.time) - timeToHours(b.time));
+      persistAppState();
+      renderMealsList();
+      updatePredictionAndCalibrationCards();
+      render24HourRhythmChart();
+      flashMealSaveStatus();
+    }
+
+    function removeMeal(mealId) {
+      state.meals = state.meals.filter(m => m.id !== mealId);
+      persistAppState();
+      renderMealsList();
+      updatePredictionAndCalibrationCards();
+      render24HourRhythmChart();
+      flashMealSaveStatus();
+    }
+
+    function flashMealSaveStatus() {
+      const el = document.getElementById('meal-save-status');
+      if (!el) return;
+      el.textContent = 'Updated graph & curve';
+      setTimeout(() => {
+        if (el) el.textContent = 'Auto-saved';
+      }, 1400);
+    }
+
+    // --- 26-Week Study Consistency Heatmap ---
+    function renderStudyHeatmap() {
+      const gridEl = document.getElementById('study-heatmap-grid');
+      if (!gridEl) return;
+
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const todayKey = getLocalDateKey(today);
+
+      const totalsByDate = {};
+      (state.entries || []).forEach(entry => {
+        const dKey = entry.dateKey || todayKey;
+        totalsByDate[dKey] = (totalsByDate[dKey] || 0) + (Number(entry.durationMins) || 0);
+      });
+
+      const activeDateKeys = Object.keys(totalsByDate).filter(k => totalsByDate[k] > 0);
+      let streak = 0;
+      const cursor = new Date(today);
+      if ((totalsByDate[todayKey] || 0) === 0) {
+        cursor.setDate(cursor.getDate() - 1);
+      }
+      while (true) {
+        const key = getLocalDateKey(cursor);
+        if ((totalsByDate[key] || 0) > 0) {
+          streak += 1;
+          cursor.setDate(cursor.getDate() - 1);
+        } else {
+          break;
+        }
+      }
+
+      const streakEl = document.getElementById('heatmap-streak');
+      const activeDaysEl = document.getElementById('heatmap-active-days');
+      if (streakEl) streakEl.textContent = `${streak}d`;
+      if (activeDaysEl) activeDaysEl.textContent = String(activeDateKeys.length);
+
+      const weeksCount = 26;
+      const endSunday = new Date(today);
+      endSunday.setDate(today.getDate() - today.getDay());
+      const startDate = new Date(endSunday);
+      startDate.setDate(endSunday.getDate() - ((weeksCount - 1) * 7));
+
+      const cellsHtml = [];
+      const totalDays = weeksCount * 7;
+      for (let i = 0; i < totalDays; i++) {
+        const d = new Date(startDate);
+        d.setDate(startDate.getDate() + i);
+        const key = getLocalDateKey(d);
+        const isFuture = d > today;
+        const mins = totalsByDate[key] || 0;
+
+        let colorCls = 'bg-sand border border-hairline/80';
+        if (isFuture) {
+          colorCls = 'bg-transparent border border-transparent';
+        } else if (mins >= 120) {
+          colorCls = 'bg-sage border border-sage';
+        } else if (mins >= 75) {
+          colorCls = 'bg-sage/75 border border-sage/80';
+        } else if (mins >= 35) {
+          colorCls = 'bg-sage/50 border border-sage/60';
+        } else if (mins > 0) {
+          colorCls = 'bg-sage/25 border border-sage/40';
+        }
+
+        const ringCls = key === todayKey ? 'ring-1 ring-ink ring-offset-1 ring-offset-paper' : '';
+        const label = `${key}: ${formatMinutesCompact(mins)} studied`;
+        cellsHtml.push(
+          `<button type="button" onmouseenter="inspectHeatmapDay('${key}', ${mins})" onclick="inspectHeatmapDay('${key}', ${mins})" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}" class="w-3 h-3 rounded-[3px] ${colorCls} ${ringCls} transition-transform hover:scale-125 focus:outline-none"></button>`
+        );
+      }
+
+      gridEl.innerHTML = cellsHtml.join('');
+    }
+
+    function inspectHeatmapDay(dateKey, mins) {
+      const detailEl = document.getElementById('heatmap-hover-detail');
+      if (!detailEl) return;
+      detailEl.innerHTML = `<strong class="text-ink">${escapeHtml(dateKey)}</strong> &bull; ${formatMinutesCompact(mins)} total study &amp; break time`;
+    }
+
+    // --- Integrated Study To-Do List ---
+    function renderTodoList() {
+      const container = document.getElementById('todo-list-container');
+      const summaryEl = document.getElementById('todo-summary-text');
+      if (!container) return;
+
+      const todos = state.todos || [];
+      const remaining = todos.filter(t => !t.completed).length;
+      if (summaryEl) {
+        summaryEl.textContent = `${remaining} task${remaining === 1 ? '' : 's'} remaining`;
+      }
+
+      if (todos.length === 0) {
+        container.innerHTML = `<div class="text-xs text-muted bg-paper/80 p-3 rounded-xl border border-hairline">No study tasks queued. Add a topic above or sync from Google Tasks.</div>`;
+        return;
+      }
+
+      container.innerHTML = todos.map(todo => `
+        <div class="bg-paper px-3 py-2 rounded-xl border border-hairline flex items-center justify-between gap-2 group">
+          <label class="flex items-center gap-2.5 flex-1 min-w-0 cursor-pointer">
+            <input
+              type="checkbox"
+              ${todo.completed ? 'checked' : ''}
+              onchange="toggleTodoItem('${escapeHtml(todo.id)}')"
+              class="rounded border-hairline text-sage focus:ring-sage cursor-pointer"
+            />
+            <span class="truncate ${todo.completed ? 'line-through text-muted' : 'text-ink font-medium'}">${escapeHtml(todo.text)}</span>
+          </label>
+          <div class="flex items-center gap-1.5 shrink-0">
+            ${!todo.completed ? `<button type="button" onclick="focusOnTodo('${escapeHtml(todo.id)}')" class="px-2 py-0.5 rounded-full bg-sage/10 hover:bg-sage/20 text-sage font-semibold text-[10px] transition" title="Set as active session task">Focus</button>` : ''}
+            <button type="button" onclick="deleteTodoItem('${escapeHtml(todo.id)}')" class="text-muted hover:text-terracotta px-1 rounded transition" title="Remove task">&#10005;</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function addTodoItem(e) {
+      e.preventDefault();
+      const input = document.getElementById('input-new-todo');
+      const text = sanitizeCleanText(input.value, 100, '');
+      if (!text) return;
+
+      state.todos.unshift({
+        id: 'todo_' + Date.now(),
+        text,
+        completed: false,
+        googleTaskId: ''
+      });
+      input.value = '';
+      persistAppState();
+      renderTodoList();
+    }
+
+    function toggleTodoItem(todoId) {
+      const item = (state.todos || []).find(t => t.id === todoId);
+      if (!item) return;
+      item.completed = !item.completed;
+      persistAppState();
+      renderTodoList();
+      if (item.googleTaskId && googleAccessToken) {
+        updateGoogleTaskStatus(item.googleTaskId, item.completed);
+      }
+    }
+
+    function focusOnTodo(todoId) {
+      const item = (state.todos || []).find(t => t.id === todoId);
+      if (!item) return;
+      state.intention = item.text;
+      const intentionInput = document.getElementById('session-intention');
+      if (intentionInput) intentionInput.value = item.text;
+      persistAppState();
+      showQuietToast(`Active task set to "${item.text}".`);
+    }
+
+    function deleteTodoItem(todoId) {
+      state.todos = (state.todos || []).filter(t => t.id !== todoId);
+      persistAppState();
+      renderTodoList();
+    }
+
+    function clearCompletedTodos() {
+      state.todos = (state.todos || []).filter(t => !t.completed);
+      persistAppState();
+      renderTodoList();
+    }
+
+    // --- Google Calendar & Google Tasks Integration + .ICS Export ---
+    let googleAccessToken = null;
+    let googleTokenClient = null;
+
+    function openGoogleSyncModal() {
+      const input = document.getElementById('input-google-client-id');
+      if (input) input.value = (state.googleSync && state.googleSync.clientId) || '';
+      syncGoogleSyncUI();
+      document.getElementById('google-sync-modal').classList.remove('hidden');
+    }
+
+    function closeGoogleSyncModal() {
+      document.getElementById('google-sync-modal').classList.add('hidden');
+    }
+
+    function saveGoogleClientId(val) {
+      if (!state.googleSync) state.googleSync = { clientId: '', connectedEmail: '', lastSyncedAt: '' };
+      state.googleSync.clientId = sanitizeCleanText(val, 140, '');
+      persistAppState();
+    }
+
+    function syncGoogleSyncUI() {
+      const dot = document.getElementById('google-sync-dot');
+      const label = document.getElementById('google-sync-btn-label');
+      const statusBox = document.getElementById('google-sync-status-box');
+      const connected = Boolean(googleAccessToken);
+
+      if (dot) dot.className = connected ? 'w-2 h-2 rounded-full bg-sage animate-pulse' : 'w-2 h-2 rounded-full bg-muted/40';
+      if (label) label.textContent = connected ? 'Google Connected' : 'Google Sync';
+      if (statusBox) {
+        const lastSync = (state.googleSync && state.googleSync.lastSyncedAt) ? ` • Last synced: ${escapeHtml(state.googleSync.lastSyncedAt)}` : '';
+        statusBox.innerHTML = connected
+          ? `Status: <strong class="text-sage">Connected to Google Calendar &amp; Tasks</strong>${lastSync}`
+          : `Status: <strong class="text-ink">Not connected</strong> &bull; Enter a Google OAuth Client ID above or export any session as a universal <code class="bg-sand px-1 rounded">.ics</code> calendar file.`;
+      }
+    }
+
+    function connectGoogleAccount() {
+      const clientId = ((state.googleSync && state.googleSync.clientId) || document.getElementById('input-google-client-id').value || '').trim();
+      if (!clientId) {
+        showQuietToast('Please paste your Google OAuth 2.0 Web Client ID first.');
+        return;
+      }
+      saveGoogleClientId(clientId);
+
+      if (!window.google || !google.accounts || !google.accounts.oauth2) {
+        showQuietToast('Google Identity script is still loading. Try again in a moment or check your connection.');
+        return;
+      }
+
+      googleTokenClient = google.accounts.oauth2.initTokenClient({
+        client_id: clientId,
+        scope: 'https://www.googleapis.com/auth/calendar.events https://www.googleapis.com/auth/tasks',
+        callback: async (tokenResponse) => {
+          if (tokenResponse && tokenResponse.access_token) {
+            googleAccessToken = tokenResponse.access_token;
+            syncGoogleSyncUI();
+            showQuietToast('Connected to Google! Syncing Google Tasks & Calendar...');
+            await syncGoogleTasksAndCalendarNow();
+          }
+        }
+      });
+      googleTokenClient.requestAccessToken({ prompt: 'consent' });
+    }
+
+    async function syncGoogleTasksAndCalendarNow() {
+      if (!googleAccessToken) {
+        connectGoogleAccount();
+        return;
+      }
+      try {
+        const tasksResp = await fetch('https://tasks.googleapis.com/tasks/v1/lists/@default/tasks?showCompleted=false&maxResults=30', {
+          headers: { Authorization: `Bearer ${googleAccessToken}` }
+        });
+        if (tasksResp.ok) {
+          const data = await tasksResp.json();
+          const items = Array.isArray(data.items) ? data.items : [];
+          let addedCount = 0;
+          items.forEach(gTask => {
+            if (!gTask.title) return;
+            const exists = (state.todos || []).some(t => t.googleTaskId === gTask.id || t.text.toLowerCase() === gTask.title.trim().toLowerCase());
+            if (!exists) {
+              state.todos.unshift({
+                id: 'todo_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+                text: sanitizeCleanText(gTask.title, 100, 'Google Task'),
+                completed: gTask.status === 'completed',
+                googleTaskId: sanitizeCleanText(gTask.id, 96, '')
+              });
+              addedCount++;
+            }
+          });
+          if (addedCount > 0) renderTodoList();
+        }
+
+        const pred = getNextSessionPrediction();
+        const start = new Date();
+        const end = new Date(start.getTime() + pred.studyMins * 60000);
+        const taskTitle = (state.intention || 'Deep Focus Block').trim();
+
+        await fetch('https://www.googleapis.com/calendar/v3/calendars/primary/events', {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${googleAccessToken}`,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            summary: `Focus Optimizer: ${taskTitle} (${pred.studyMins}m)`,
+            description: `Scheduled via Focus Optimizer (${pred.windowQuality}). Followed by a ${pred.breakMins}m recovery break.`,
+            start: { dateTime: start.toISOString() },
+            end: { dateTime: end.toISOString() }
+          })
+        });
+
+        state.googleSync.lastSyncedAt = getCurrentTimeStrings().timeStr;
+        persistAppState();
+        syncGoogleSyncUI();
+        showQuietToast('Synced Google Tasks to To-Do List & scheduled suggested focus block on Google Calendar!');
+      } catch (err) {
+        showQuietToast('Google sync encountered an error. Please verify your Client ID and authorized origin.');
+      }
+    }
+
+    async function pushCompletedSessionToGoogleCalendar(taskName, studiedMins, breakMins) {
+      if (!googleAccessToken) return;
+      try {
+        const end = new Date();
+        const start = new Date(end.getTime() - studiedMins * 60000);
+        await fetch('https://www.googleapis.com/calendar/v3/calendars/primary/events', {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${googleAccessToken}`,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            summary: `Completed Study: ${taskName} (${studiedMins}m)`,
+            description: `Logged by Focus Optimizer (${studiedMins}m focus + ${breakMins}m recovery break).`,
+            start: { dateTime: start.toISOString() },
+            end: { dateTime: end.toISOString() }
+          })
+        });
+      } catch (e) {}
+    }
+
+    async function updateGoogleTaskStatus(googleTaskId, completed) {
+      if (!googleAccessToken || !googleTaskId) return;
+      try {
+        await fetch(`https://tasks.googleapis.com/tasks/v1/lists/@default/tasks/${encodeURIComponent(googleTaskId)}`, {
+          method: 'PATCH',
+          headers: {
+            Authorization: `Bearer ${googleAccessToken}`,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ status: completed ? 'completed' : 'needsAction' })
+        });
+      } catch (e) {}
+    }
+
+    function exportScheduleToICS() {
+      const pred = getNextSessionPrediction();
+      const start = new Date();
+      const end = new Date(start.getTime() + pred.studyMins * 60000);
+      const toICSDate = (d) => d.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+      const taskTitle = (state.intention || 'Deep Focus Block').replace(/[\r\n]/g, ' ');
+
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Focus Optimizer//Study Schedule//EN',
+        'BEGIN:VEVENT',
+        `UID:focus-optimizer-${Date.now()}@focusoptimizer`,
+        `DTSTAMP:${toICSDate(new Date())}`,
+        `DTSTART:${toICSDate(start)}`,
+        `DTEND:${toICSDate(end)}`,
+        `SUMMARY:Focus Optimizer: ${taskTitle} (${pred.studyMins}m)`,
+        `DESCRIPTION:${pred.windowQuality} - Followed by a ${pred.breakMins}m recovery break.`,
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `focus_optimizer_block_${getLocalDateKey(start)}.ics`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showQuietToast(`Downloaded .ics calendar event (${pred.studyMins}m study block).`);
+    }
+
+    // --- Session Log, Sound & Sample Data ---
+    function renderDayLogList() {
+      const container = document.getElementById('day-log-list');
+      if (!container) return;
+
+      const entries = [...(state.entries || [])].slice(-25).reverse();
+      if (entries.length === 0) {
+        container.innerHTML = `<div class="text-xs text-muted bg-alabaster p-3 rounded-xl border border-hairline">No sessions recorded yet. Start the count-up stopwatch and tap "Lost Focus" when ready.</div>`;
+        return;
+      }
+
+      container.innerHTML = entries.map(item => `
+        <div class="bg-alabaster px-3 py-2 rounded-xl border border-hairline flex items-center justify-between gap-2">
+          <div class="min-w-0">
+            <div class="font-medium text-ink truncate">${escapeHtml(item.timeStr)} &bull; ${escapeHtml(item.task)}</div>
+            <div class="text-[11px] text-muted truncate">${escapeHtml(item.dateKey || '')} &bull; ${escapeHtml(item.note)}</div>
+          </div>
+          <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold shrink-0 ${item.type === 'BREAK' ? 'bg-terracotta/15 text-terracotta' : 'bg-sage/15 text-sage'}">
+            ${item.durationMins}m
+          </span>
+        </div>
+      `).join('');
+    }
+
+    function toggleSound() {
+      state.soundEnabled = !state.soundEnabled;
+      persistAppState();
+      updateSoundToggleUI();
+      if (state.soundEnabled) playGentleChime();
+    }
+
+    function updateSoundToggleUI() {
+      const ind = document.getElementById('sound-indicator');
+      const lbl = document.getElementById('sound-label');
+      if (ind) ind.className = state.soundEnabled ? 'w-1.5 h-1.5 rounded-full bg-sage' : 'w-1.5 h-1.5 rounded-full bg-muted/40';
+      if (lbl) lbl.textContent = state.soundEnabled ? 'Chime On' : 'Chime Off';
+    }
+
+    function toggleSmartBreakRule() {
+      const cb = document.getElementById('toggle-meal-buffer');
+      state.smartBreakAdjustment = cb ? cb.checked : true;
+      persistAppState();
+      updatePredictionAndCalibrationCards();
+    }
+
+    function saveIntention() {
+      const el = document.getElementById('session-intention');
+      if (!el) return;
+      state.intention = sanitizeCleanText(el.value, 120, '');
+      persistAppState();
+    }
+
+    function playGentleChime() {
+      if (!state.soundEnabled || typeof Tone === 'undefined') return;
+      try {
+        Tone.start().then(() => {
+          const synth = new Tone.Synth({
+            oscillator: { type: 'sine' },
+            envelope: { attack: 0.04, decay: 0.3, sustain: 0.1, release: 1.2 }
+          }).toDestination();
+          synth.volume.value = -10;
+          synth.triggerAttackRelease('E5', '8n');
+          setTimeout(() => synth.triggerAttackRelease('B5', '4n'), 180);
+        }).catch(() => {});
+      } catch (e) {}
+    }
+
+    function seedRealisticDayData() {
+      const todayKey = getLocalDateKey(new Date());
+      const sampleBlocks = [
+        { timeStr: '09:15', hourFloat: 9.25, durationMins: 42, focusScore: 9, type: 'STUDY', task: 'Morning Deep Work', note: 'Peak morning study session' },
+        { timeStr: '09:57', hourFloat: 9.95, durationMins: 8, focusScore: 9, type: 'BREAK', task: '20% Recovery Break', note: '8m break (counted toward daily total)' },
+        { timeStr: '13:15', hourFloat: 13.25, durationMins: 26, focusScore: 6, type: 'STUDY', task: 'Post-Lunch Review', note: 'Shorter block during post-lunch digestion' },
+        { timeStr: '13:41', hourFloat: 13.68, durationMins: 6, focusScore: 6, type: 'BREAK', task: '23% Recovery Break', note: '6m post-meal recovery break' }
+      ];
+      sampleBlocks.forEach((b, idx) => {
+        state.entries.push({
+          id: Date.now() + idx,
+          dateKey: todayKey,
+          isFocused: b.type === 'STUDY',
+          ...b
+        });
+      });
+      persistAppState();
+      renderAll();
+      showQuietToast('Added sample study & break blocks to today’s 24-hour chart.');
+    }
+
+    function resetUserProfile() {
+      state.profile = cloneDefaultUserData().profile;
+      persistAppState();
+      renderAll();
+      showQuietToast('Focus average reset to 0/5 sessions.');
+    }
+
+    // --- Profile Vault, Legal Modals & Toast Helpers ---
+    function openAccountModal() {
+      renderSavedProfilesList();
+      document.getElementById('account-modal').classList.remove('hidden');
+    }
+
+    function closeAccountModal() {
+      document.getElementById('account-modal').classList.add('hidden');
+    }
+
+    function renderSavedProfilesList() {
+      const listEl = document.getElementById('saved-profiles-list');
+      if (!listEl) return;
+      const names = Object.keys(vault.users || {});
+      listEl.innerHTML = names.map(name => {
+        const isCurrent = name === vault.activeUser;
+        const u = vault.users[name];
+        const hasPin = Boolean(u && u.pin);
+        const baseline = (u && u.profile && u.profile.savedOptimalMinutes) || 35;
+        return `
+          <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl border ${isCurrent ? 'bg-sage/10 border-sage/40' : 'bg-alabaster border-hairline'} text-xs">
+            <div>
+              <span class="font-semibold text-ink">${escapeHtml(name)}</span>
+              ${hasPin ? '<span class="ml-1 text-[10px] text-muted">(PIN)</span>' : ''}
+              <span class="text-[11px] text-muted ml-2">${baseline}m avg</span>
+            </div>
+            ${isCurrent
+              ? '<span class="text-[11px] font-semibold text-sage">Active</span>'
+              : `<button type="button" data-profile-name="${escapeHtml(name)}" onclick="switchToProfile(this.dataset.profileName)" class="px-2.5 py-1 rounded-full bg-paper border border-hairline hover:bg-sand text-ink font-medium">Switch</button>`
+            }
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function switchToProfile(profileName) {
+      const target = vault.users[profileName];
+      if (!target) return;
+      if (target.pin) {
+        const entered = window.prompt(`Enter passcode for ${profileName}:`);
+        if (entered === null) return;
+        const ok = await verifyPinMatch(target.pin, entered);
+        if (!ok) {
+          showQuietToast('Incorrect passcode.');
+          return;
+        }
+      }
+      vault.activeUser = profileName;
+      state = vault.users[profileName];
+      persistAppState();
+      syncInputsFromState();
+      renderAll();
+      renderSavedProfilesList();
+      closeAccountModal();
+      showQuietToast(`Signed in as ${profileName}.`);
+    }
+
+    async function handleProfileLoginOrCreate(e) {
+      e.preventDefault();
+      const rawName = document.getElementById('profile-username-input').value;
+      const rawPin = document.getElementById('profile-pin-input').value;
+      const name = sanitizeCleanText(rawName, 28, '');
+      if (!name) return;
+
+      if (vault.users[name]) {
+        const existing = vault.users[name];
+        if (existing.pin) {
+          const ok = await verifyPinMatch(existing.pin, rawPin);
+          if (!ok) {
+            showQuietToast('Incorrect passcode for existing profile.');
+            return;
+          }
+        }
+        vault.activeUser = name;
+        state = existing;
+      } else {
+        const newUser = cloneDefaultUserData();
+        newUser.pin = rawPin ? await hashPinSHA256(rawPin) : '';
+        vault.users[name] = newUser;
+        vault.activeUser = name;
+        state = newUser;
+      }
+
+      document.getElementById('profile-username-input').value = '';
+      document.getElementById('profile-pin-input').value = '';
+      persistAppState();
+      syncInputsFromState();
+      renderAll();
+      closeAccountModal();
+      showQuietToast(`Signed in to profile "${name}".`);
+    }
+
+    function exportProfileBackup() {
+      const payload = JSON.stringify(vault, null, 2);
+      const blob = new Blob([payload], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `focus_optimizer_backup_${getLocalDateKey(new Date())}.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showQuietToast('Exported Focus Optimizer profile backup (.json).');
+    }
+
+    function importProfileBackup(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      if (file.size > 1048576) {
+        showQuietToast('Backup file exceeds 1 MB limit.');
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = stripUnsafeKeys(JSON.parse(String(reader.result || '')));
+          const extracted = extractVaultFromCandidate(parsed);
+          if (!extracted) {
+            showQuietToast('Invalid Focus Optimizer backup file.');
+            return;
+          }
+          vault = extracted;
+          state = vault.users[vault.activeUser];
+          persistAppState();
+          syncInputsFromState();
+          renderAll();
+          renderSavedProfilesList();
+          closeAccountModal();
+          showQuietToast('Backup restored successfully!');
+        } catch (err) {
+          showQuietToast('Could not parse JSON backup file.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function openLegalModal(topic) {
+      const titleEl = document.getElementById('legal-modal-title');
+      const bodyEl = document.getElementById('legal-modal-body');
+      const docs = {
+        privacy: {
+          title: 'Privacy Policy',
+          html: `
+            <p><strong>Local-First Storage:</strong> Focus Optimizer stores your study logs, sleep windows, meal schedules, and to-do items locally inside your browser (<code>localStorage</code>). We do not operate a central database that harvests your personal study habits.</p>
+            <p><strong>Google Calendar &amp; Tasks (Optional):</strong> If you explicitly connect a Google OAuth Client ID, access tokens remain strictly in your active browser session memory to sync tasks and calendar events directly with Google APIs.</p>
+            <p><strong>Advertising &amp; Cookies:</strong> Third-party advertising partners (such as Google AdSense) may use cookies or local identifiers to serve non-intrusive ads below the fold. You can manage ad personalization anytime via <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-sage underline">Google Ad Settings</a>.</p>
+          `
+        },
+        terms: {
+          title: 'Terms of Use',
+          html: `
+            <p>Focus Optimizer is provided as a personal productivity and time-management companion for students, researchers, and professionals.</p>
+            <p>Energy estimates and sleep scores are educational productivity models and do not constitute medical advice. Always prioritize adequate rest and personal well-being.</p>
+          `
+        },
+        security: {
+          title: 'Local Data & Client-Side Security',
+          html: `
+            <p><strong>SHA-256 Passcode Hashing:</strong> Optional profile PINs are hashed in-browser using the Web Crypto API (<code>SHA-256</code>) before being written to local storage.</p>
+            <p><strong>XSS &amp; Schema Hardening:</strong> All user-entered labels, tasks, and imported JSON backups are sanitized and validated against strict schemas prior to rendering.</p>
+          `
+        },
+        contact: {
+          title: 'Contact & Support',
+          html: `
+            <p>Have feedback, feature requests, or questions about Focus Optimizer?</p>
+            <p>Reach out anytime at <strong class="text-ink">gnis24809@gmail.com</strong>.</p>
+          `
+        }
+      };
+      const selected = docs[topic] || docs.privacy;
+      titleEl.textContent = selected.title;
+      bodyEl.innerHTML = selected.html;
+      document.getElementById('legal-modal').classList.remove('hidden');
+    }
+
+    function closeLegalModal() {
+      document.getElementById('legal-modal').classList.add('hidden');
+    }
+
+    let toastTimeout = null;
+    function showQuietToast(message) {
+      const toast = document.getElementById('quiet-toast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 4200);
+    }
+
+    function syncInputsFromState() {
+      const activeUserEl = document.getElementById('header-active-user');
+      const drawerUserEl = document.getElementById('drawer-profile-name');
+      if (activeUserEl) activeUserEl.textContent = vault.activeUser;
+      if (drawerUserEl) drawerUserEl.textContent = vault.activeUser;
+
+      const intentionEl = document.getElementById('session-intention');
+      if (intentionEl) intentionEl.value = state.intention || '';
+
+      const bedEl = document.getElementById('sleep-bedtime');
+      const wakeEl = document.getElementById('sleep-waketime');
+      if (bedEl) bedEl.value = (state.sleep && state.sleep.bedtime) || '23:15';
+      if (wakeEl) wakeEl.value = (state.sleep && state.sleep.wakeTime) || '07:15';
+
+      const metrics = computeSleepQualityMetrics(state.sleep);
+      const badge = document.getElementById('sleep-duration-badge');
+      if (badge) {
+        badge.textContent = `${metrics.duration.toFixed(1)}h sleep • Score ${metrics.score}/100`;
+      }
+
+      const mealBufferCb = document.getElementById('toggle-meal-buffer');
+      if (mealBufferCb) mealBufferCb.checked = Boolean(state.smartBreakAdjustment);
+
+      updateSoundToggleUI();
+      renderMealsList();
+    }
+
+    // Initialize on load
+    (function initApp() {
+      renderFlowTip();
+      if (isVaultEmptyDefault(vault)) {
+        recoverLegacyBrowserStorage(false);
+      }
+      syncInputsFromState();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
